@@ -1,0 +1,5 @@
+﻿method,mode,tp,fp,fn,precision,recall,f1,truth_count,pred_count
+Qwen本地大模型,strict,6,167,424,0.0347,0.014,0.0199,430,173
+Qwen本地大模型,taxonomy,137,26,283,0.8405,0.3262,0.47,420,163
+正则baseline,strict,47,301,383,0.1351,0.1093,0.1208,430,348
+正则baseline,taxonomy,189,55,231,0.7746,0.45,0.5693,420,244

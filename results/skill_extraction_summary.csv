@@ -1,0 +1,2938 @@
+﻿job_id,job_title,category,extraction_status,extraction_source,prompt_version,skill_count,quality_status,quality_issues,empty_evidence_count,unsupported_evidence_count
+SEC001,网络安全工程师,网络安全,success,第一次提取,prompt_v1,0,需要人工复核,技能列表为空,0,0
+SEC002,信息安全工程师,网络安全,success,第一次提取,prompt_v1,7,通过基础检查,,0,0
+SEC003,网络安全工程师,网络安全,success,第一次提取,prompt_v1,12,通过基础检查,,0,0
+SEC004,高级/资深研发工程师-信息安全,网络安全,failed,,,0,无法检查,"模型输出JSON解析失败：Expecting value: line 78 column 27 (char 1850)；模型原始输出：{
+  ""skills"": [
+    {
+      ""name"": ""身份权限"",
+      ""category"": ""安全运营与防护"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""熟悉身份权限、数据脱敏与加密、接口安全、应用安全等技术""
+    },
+    {
+      ""name"": ""数据脱敏"",
+      ""category"": ""安全运营与防护"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""熟悉身份权限、数据脱敏与加密、接口安全、应用安全等技术""
+    },
+    {
+      ""name"": ""数据加密"",
+      ""category"": ""安全运营与防护"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""熟悉身份权限、数据脱敏与加密、接口安全、应用安全等技术""
+    },
+    {
+      ""name"": ""接口安全"",
+      ""category"": ""安全运营与防护"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""熟悉身份权限、数据脱敏与加密、接口安全、应用安全等技术""
+    },
+    {
+      ""name"": ""应用安全"",
+      ""category"": ""安全运营与防护"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""熟悉身份权限、数据脱敏与加密、接口安全、应用安全等技术""
+    },
+    {
+      ""name"": ""SAST"",
+      ""category"": ""漏洞与渗透测试"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""建设SAST/DAST/SCA等检测能力接入CI/CD""
+    },
+    {
+      ""name"": ""DAST"",
+      ""category"": ""漏洞与渗透测试"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""建设SAST/DAST/SCA等检测能力接入CI/CD""
+    },
+    {
+      ""name"": ""SCA"",
+      ""category"": ""漏洞与渗透测试"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""建设SAST/DAST/SCA等检测能力接入CI/CD""
+    },
+    {
+      ""name"": ""CI/CD"",
+      ""category"": ""安全工具与平台"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""建设SAST/DAST/SCA等检测能力接入CI/CD""
+    },
+    {
+      ""name"": ""DevSecOps"",
+      ""category"": ""安全工具与平台"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""推动DevSecOps落地""
+    },
+    {
+      ""name"": ""SQ",0,0
+SEC005,资深信息安全工程师,网络安全,success,第一次提取,prompt_v1,9,通过基础检查,,0,0
+SEC006,网络安全岗,网络安全,success,第二次重试,prompt_v2,1,通过基础检查,,0,0
+SEC007,网络安全工程师,网络安全,success,第一次提取,prompt_v1,7,通过基础检查,,0,0
+SEC008,网络安全工程师,网络安全,success,第一次提取,prompt_v1,10,通过基础检查,,0,0
+SEC009,网络安全岗（网络安全和数据安全方向）,网络安全,success,第二次重试,prompt_v2,2,需要人工复核,1项技能缺少原文证据,1,0
+SEC010,安全管理工程师,网络安全,success,第一次提取,prompt_v1,7,通过基础检查,,0,0
+SEC011,信息安全工程师,网络安全,success,第一次提取,prompt_v1,7,通过基础检查,,0,0
+SEC012,信息安全工程师,网络安全,failed,,,0,无法检查,"HTTP 500: {""error"":""prediction aborted, token repeat limit reached""}",0,0
+SEC013,信息安全工程师,网络安全,success,第一次提取,prompt_v1,8,通过基础检查,,0,0
+SEC014,信息安全工程师,网络安全,success,第一次提取,prompt_v1,10,通过基础检查,,0,0
+SEC015,网络安全工程师,网络安全,success,第一次提取,prompt_v1,5,需要人工复核,1项证据未能在原文中匹配,0,1
+SEC016,信息安全工程师,网络安全,failed,,,0,无法检查,"模型输出JSON解析失败：Unterminated string starting at: line 79 column 7 (char 1886)；模型原始输出：{
+  ""skills"": [
+    {
+      ""name"": ""等保三级测评"",
+      ""category"": ""安全标准与合规"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""有等保三级测评主导/深度参与经验，或参与过卫健委、医保局数据安全专项检查应对经历者优先""
+    },
+    {
+      ""name"": ""医疗健康大数据监管"",
+      ""category"": ""安全标准与合规"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""精准落地浙江省/杭州市医疗健康大数据监管要求""
+    },
+    {
+      ""name"": ""数据分类分级管理"",
+      ""category"": ""数据库与数据安全"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""负责患者隐私数据PII分类分级管理""
+    },
+    {
+      ""name"": ""数据风险评估"",
+      ""category"": ""安全运营与防护"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""定期开展数据安全风险评估，杜绝数据泄露风险""
+    },
+    {
+      ""name"": ""数据共享合规"",
+      ""category"": ""数据库与数据安全"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""审核医院数据交互协议，筑牢数据共享合规底线""
+    },
+    {
+      ""name"": ""云平台安全配置基线"",
+      ""category"": ""云与容器安全"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""基于主流公有云平台，搭建安全配置基线，实时监控云端安全态势""
+    },
+    {
+      ""name"": ""漏洞扫描"",
+      ""category"": ""漏洞与渗透测试"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""组织漏洞扫描、渗透测试、代码审计""
+    },
+    {
+      ""name"": ""渗透测试"",
+      ""category"": ""漏洞与渗透测试"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""组织漏洞扫描、渗透测试、代码审计""
+    },
+    {
+      ""name"": ""代码审计"",
+      ""category"": ""漏洞与渗透测试"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""组织漏洞扫描、渗透测试、代码审计""
+    },
+    {
+      ""name"": ""DevSecOps安全流程"",
+      ""category"": ""安全运营与防护"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""推动研发团队融入DevSecOps安全流程""
+    },
+    {
+      ""name"": ""安全事件应急响应机制I",0,0
+SEC017,信息安全工程师,网络安全,success,第一次提取,prompt_v1,4,通过基础检查,,0,0
+SEC018,网络安全管理工程师,网络安全,success,第一次提取,prompt_v1,0,需要人工复核,技能列表为空,0,0
+SEC019,信息安全运营工程师,网络安全,success,第一次提取,prompt_v1,7,通过基础检查,,0,0
+SEC020,信息安全工程师,网络安全,success,第一次提取,prompt_v1,4,通过基础检查,,0,0
+SEC021,网络信息安全工程师,网络安全,success,第一次提取,prompt_v1,5,通过基础检查,,0,0
+SEC022,信息安全工程师,网络安全,success,第一次提取,prompt_v1,7,通过基础检查,,0,0
+SEC023,信息安全工程师,网络安全,success,第一次提取,prompt_v1,9,通过基础检查,,0,0
+SEC024,信息安全工程师,网络安全,failed,,,0,无法检查,"模型输出JSON解析失败：Unterminated string starting at: line 64 column 15 (char 1797)；模型原始输出：{
+  ""skills"": [
+    {
+      ""name"": ""防火墙配置与管理"",
+      ""category"": ""安全工具与平台"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""熟悉主流安全设备与工具如防火墙、IDS/IPS、WAF、SIEM、漏洞扫描工具等的配置与管理""
+    },
+    {
+      ""name"": ""入侵检测系统配置与管理"",
+      ""category"": ""安全工具与平台"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""熟悉主流安全设备与工具如防火墙、IDS/IPS、WAF、SIEM、漏洞扫描工具等的配置与管理""
+    },
+    {
+      ""name"": ""入侵防御系统配置与管理"",
+      ""category"": ""安全工具与平台"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""熟悉主流安全设备与工具如防火墙、IDS/IPS、WAF、SIEM、漏洞扫描工具等的配置与管理""
+    },
+    {
+      ""name"": ""Web应用防火墙配置与管理"",
+      ""category"": ""安全工具与平台"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""熟悉主流安全设备与工具如防火墙、IDS/IPS、WAF、SIEM、漏洞扫描工具等的配置与管理""
+    },
+    {
+      ""name"": ""安全信息和事件管理系统配置与管理"",
+      ""category"": ""安全工具与平台"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""熟悉主流安全设备与工具如防火墙、IDS/IPS、WAF、SIEM、漏洞扫描工具等的配置与管理""
+    },
+    {
+      ""name"": ""漏洞扫描工具使用"",
+      ""category"": ""安全工具与平台"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""熟悉主流安全设备与工具如防火墙、IDS/IPS、WAF、SIEM、漏洞扫描工具等的配置与管理""
+    },
+    {
+      ""name"": ""Linux系统操作与维护"",
+      ""category"": ""操作系统与脚本"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""精通操作系统Linux/Windows及网络协议TCP/IP、HTTP/HTTPS等的安全防护与故障排查""
+    },
+    {
+      ""name"": ""Windows系统操作与维护"",
+      ""category"": ""操作系统与脚本"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""精通操作系统Linux/Windows及网络协议TCP/IP、HTTP/HTTPS等的安全防护与故障排查""
+    },
+    {
+      ""name"": ""TCP/IP安全防护"",
+      ""category"": ""网络基础与协议"",
+      ""requirement_l",0,0
+SEC025,网络安全工程师,网络安全,success,第一次提取,prompt_v1,8,通过基础检查,,0,0
+SEC026,网络安全工程师,网络安全,success,第一次提取,prompt_v1,10,通过基础检查,,0,0
+SEC027,IT信息安全岗,网络安全,failed,,,0,无法检查,"模型输出JSON解析失败：Unterminated string starting at: line 67 column 19 (char 1751)；模型原始输出：{
+  ""skills"": [
+    {
+      ""name"": ""网络安全管理体系规划"",
+      ""category"": ""安全运营与防护"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""主导公司信息安全管理体系含网络安全、应用安全、数据安全的规划、搭建与持续优化""
+    },
+    {
+      ""name"": ""等保测评推进"",
+      ""category"": ""安全标准与合规"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""推动网络安全等级保护测评、ISO27001认证等合规项目落地""
+    },
+    {
+      ""name"": ""数据分类分级方案设计"",
+      ""category"": ""数据库与数据安全"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""设计数据分类分级方案，制定数据安全技术保障策略""
+    },
+    {
+      ""name"": ""数据脱敏、加密传输与存储"",
+      ""category"": ""数据库与数据安全"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""推动数据脱敏、加密传输与存储、访问控制等防护措施落地""
+    },
+    {
+      ""name"": ""数据安全风险评估"",
+      ""category"": ""安全运营与防护"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""开展数据安全风险评估，识别并处置数据泄露、非法篡改等潜在风险""
+    },
+    {
+      ""name"": ""防火墙部署配置优化"",
+      ""category"": ""网络基础与协议"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""负责防火墙、IDS/IPS、WAF、SIEM、EDR、DLP、堡垒机等安全设备的部署、配置优化""
+    },
+    {
+      ""name"": ""IDS/IPS运维"",
+      ""category"": ""网络基础与协议"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""负责防火墙、IDS/IPS、WAF、SIEM、EDR、DLP、堡垒机等安全设备的部署、配置优化""
+    },
+    {
+      ""name"": ""WAF运维"",
+      ""category"": ""网络基础与协议"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""负责防火墙、IDS/IPS、WAF、SIEM、EDR、DLP、堡垒机等安全设备的部署、配置优化""
+    },
+    {
+      ""name"": ""SIEM运维"",
+      ""category"": ""网络基础与协议"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""负责防火墙、IDS/IPS、WAF、SIEM、EDR、DLP、堡垒机等安全设备的部署、配置优化""
+    },
+    {
+      ""name"": ""EDR运维"",",0,0
+SEC028,高级信息安全工程师,网络安全,success,第一次提取,prompt_v1,0,需要人工复核,技能列表为空,0,0
+SEC029,信息安全工程师,网络安全,failed,,,0,无法检查,"模型输出JSON解析失败：Unterminated string starting at: line 73 column 7 (char 1867)；模型原始输出：{
+  ""skills"": [
+    {
+      ""name"": ""漏洞扫描"",
+      ""category"": ""漏洞与渗透测试"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""使用漏洞扫描工具（如Nessus、OpenVAS）定期开展系统漏洞检测""
+    },
+    {
+      ""name"": ""程序漏洞分析"",
+      ""category"": ""漏洞与渗透测试"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""精通网络安全技术，包括漏洞扫描、程序漏洞分析、入侵行为追踪、网站渗透测试、病毒木马防御等""
+    },
+    {
+      ""name"": ""入侵行为追踪"",
+      ""category"": ""安全运营与防护"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""精通网络安全技术，包括漏洞扫描、程序漏洞分析、入侵行为追踪、网站渗透测试、病毒木马防御等""
+    },
+    {
+      ""name"": ""网站渗透测试"",
+      ""category"": ""漏洞与渗透测试"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""精通网络安全技术，包括漏洞扫描、程序漏洞分析、入侵行为追踪、网站渗透测试、病毒木马防御等""
+    },
+    {
+      ""name"": ""病毒木马防御"",
+      ""category"": ""安全运营与防护"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""精通网络安全技术，包括漏洞扫描、程序漏洞分析、入侵行为追踪、网站渗透测试、病毒木马防御等""
+    },
+    {
+      ""name"": ""TCP/IP协议"",
+      ""category"": ""网络基础与协议"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""熟悉TCP/IP协议，掌握SQL注入、缓冲区溢出等常见攻击原理及防御策略""
+    },
+    {
+      ""name"": ""SQL注入防御"",
+      ""category"": ""漏洞与渗透测试"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""熟悉TCP/IP协议，掌握SQL注入、缓冲区溢出等常见攻击原理及防御策略""
+    },
+    {
+      ""name"": ""缓冲区溢出防御"",
+      ""category"": ""漏洞与渗透测试"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""熟悉TCP/IP协议，掌握SQL注入、缓冲区溢出等常见攻击原理及防御策略""
+    },
+    {
+      ""name"": ""DDoS攻击应对机制"",
+      ""category"": ""安全运营与防护"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""熟悉TCP/IP协议，掌握SQL注入、缓冲区溢出等常见攻击原理及防御策略""
+    },
+    {
+      ""name"": ""Wind",0,0
+SEC030,基础平台信息安全工程师,网络安全,success,第二次重试,prompt_v2,1,通过基础检查,,0,0
+SEC031,信息安全高级工程师,网络安全,success,第一次提取,prompt_v1,10,需要人工复核,1项证据未能在原文中匹配,0,1
+SEC032,信息安全工程师,网络安全,success,第一次提取,prompt_v1,0,需要人工复核,技能列表为空,0,0
+SEC033,信息安全工程师,网络安全,success,第一次提取,prompt_v1,8,通过基础检查,,0,0
+SEC034,信息安全岗,网络安全,success,第一次提取,prompt_v1,4,通过基础检查,,0,0
+SEC035,信息安全工程师（渗透测试方向）,网络安全,failed,,,0,无法检查,"模型输出JSON解析失败：Expecting ',' delimiter: line 14 column 1064 (char 1389)；模型原始输出：{
+  ""skills"": [
+    {
+      ""name"": ""Burp Suite"",
+      ""category"": ""安全工具与平台"",
+      ""requirement_level"": ""硬性要求"",
+     "": "":
+      ""evidence\"": \""精通Burp Suite、Nmap、Metasploit、Cobalt Strike等主流渗透测试工具，具备独立完成从信息收集到权限维持全流程渗透测试的能力。""
+    },
+    {
+      ""name"": ""Nmap"",
+      ""category"": ""安全工具与平台"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence\"": \""精通Burp Suite、Nmap、Metasploit、Cobalt Strike等主流渗透测试工具，具备独立完成从信息收集到权限维持全流程渗透测试的能力。\""  // 注意：这里原文证据有误，应为正确的引用格式，但根据规则只提取明确出现的技能和证据，所以保持原样但修正引号问题（实际输出中需严格按JSON规范）// 实际在JSON里要正确转义，但这里为了示例先写成这样，真实场景会处理好。但在本题中，我们严格按照要求不修改内容，只提取原文明确出现的技能和证据字符串，所以evidence字段应为原文中的句子片段（不带引号）？ 但是题目说“每项技能必须提供原文证据”，且是“简洁、规范”的，所以这里我重新思考：根据规则，要从JD中直接复制原句中提到该技能的上下文作为证据。但为了符合JSON格式和要求，evidence字段应该是字符串，包含原文中明确提及该技能的部分（不带引号）。例如对于Burp Suite，证据是“精通Burp Suite、Nmap、Metasploit、Cobalt Strike等主流渗透测试工具...” 这个句子片段。但题目说“避免整句复制”，所以可能需要更精简的证据？ 但是规则3要求：每项技能必须提供原文证据（即JD中明确提到该技能的原话）。这里我决定：evidence字段是JD中包含该技能的那个短语，例如对于Burp Suite，证据可以是“精通Burp Suite、Nmap、Metasploit、Cobalt Strike等主流渗透测试工具...” 但为了简洁，可能只取技能名称部分？ 不对，规则说“原文证据”，所以应该是JD中提到该技能的完整上下文（至少包含技能名）。但是题目要求：避免整句复制。 所以这里我选择：evidence字段是“精通Burp Suite、Nmap、Metasploit、Cobalt Strike等主流渗透测试工具，具备独立完成从信息收集到权限维持全流程渗透测试的能力。” 这个句子（因为这是原文中提到这些工具的完整句）。 但注意：题目要求技能名称简洁规范。所以对于每个技能，evidence是包含该技能的原句片段。 但是规则3说“每项技能必须提供原文证据”，且不能整句复制？ 所以这里我决定：对每个技能，取JD中提到它的那句话（但只保留关键部分）。例如：对于Burp Suite，evidence = "": ""精通Burp Suite、Nmap、Metasploit、Cobalt Strike等主流渗透测试工具""",0,0
+SEC036,信息安全工程师,网络安全,success,第一次提取,prompt_v1,12,通过基础检查,,0,0
+SEC037,信息安全工程师,网络安全,success,第一次提取,prompt_v1,6,通过基础检查,,0,0
+SEC038,信息安全工程师,网络安全,success,第二次重试,prompt_v2,1,通过基础检查,,0,0
+SEC039,信息安全工程师,网络安全,success,第一次提取,prompt_v1,0,需要人工复核,技能列表为空,0,0
+SEC040,网络安全工程师,网络安全,success,第一次提取,prompt_v1,4,通过基础检查,,0,0
+SEC041,信息安全工程师,网络安全,success,第一次提取,prompt_v1,10,需要人工复核,1项证据未能在原文中匹配,0,1
+SEC042,信息安全主管,网络安全,success,第一次提取,prompt_v1,5,通过基础检查,,0,0
+SEC043,信息安全合规主管,网络安全,failed,,,0,无法检查,"模型输出JSON解析失败：Unterminated string starting at: line 83 column 7 (char 1876)；模型原始输出：{
+  ""skills"": [
+    {
+      ""name"": ""网络安全等级保护2.0"",
+      ""category"": ""安全标准与合规"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""落实网络安全等级保护2.0及《数据安全法》等法规""
+    },
+    {
+      ""name"": ""数据安全法"",
+      ""category"": ""安全标准与合规"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""落实网络安全等级保护2.0及《数据安全法》等法规""
+    },
+    {
+      ""name"": ""ITGC合规基线"",
+      ""category"": ""安全标准与合规"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""梳理并建立ITGC合规基线""
+    },
+    {
+      ""name"": ""账号权限审计"",
+      ""category"": ""安全运营与防护"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""每季度开展全集团域账号、业务系统权限审计""
+    },
+    {
+      ""name"": ""等保自查"",
+      ""category"": ""安全标准与合规"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""主导等保自查、测评与整改闭环""
+    },
+    {
+      ""name"": ""等保测评"",
+      ""category"": ""安全标准与合规"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""主导等保自查、测评与整改闭环""
+    },
+    {
+      ""name"": ""等保整改闭环"",
+      ""category"": ""安全标准与合规"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""主导等保自查、测评与整改闭环""
+    },
+    {
+      ""name"": ""A股上市ITGC审计"",
+      ""category"": ""安全标准与合规"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""配合A股上市审计要求，梳理并建立ITGC合规基线""
+    },
+    {
+      ""name"": ""接口鉴权"",
+      ""category"": ""安全运营与防护"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""把控接口鉴权、数据流转风险""
+    },
+    {
+      ""name"": ""数据流转风险"",
+      ""category"": ""安全运营与防护"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""把控接口鉴权、数据流转风险""
+    },
+    {
+      ""name"": ""AI辅助编码的安全规范"",
+      ""category"": ""编程与开发"",
+      ""requirement_level""",0,0
+SEC044,信息安全工程师,网络安全,success,第一次提取,prompt_v1,4,通过基础检查,,0,0
+SEC045,信息安全工程师（无人机方向）,网络安全,success,第一次提取,prompt_v1,0,需要人工复核,技能列表为空,0,0
+SEC046,信息安全工程师,网络安全,failed,,,0,无法检查,"模型输出JSON解析失败：Unterminated string starting at: line 57 column 19 (char 1616)；模型原始输出：{
+  ""skills"": [
+    {
+      ""name"": ""安全基线检查"",
+      ""category"": ""安全运营与防护"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""执行安全基线检查、漏洞扫描与安全加固工作""
+    },
+    {
+      ""name"": ""漏洞扫描"",
+      ""category"": ""安全运营与防护"",
+      ""require: 1. 计算机、信息安全、网络工程等相关专业本科及以上学历；\n2. 1-3年工作经验；\n3. 了解主流操作系统Linux、Windows的安全配置与防护方法；\n4. 熟悉网络安全防护、主机安全、漏洞管理及应急响应流程；\n5. 掌握至少一种脚本语言如Shell、Python，具备安全数据分析或巡检脚本开发能力；\n6. 了解常见Web漏洞原理及渗透测试基本方法；\n7. 具备安全风险评估、事件分析与报告编写能力；\n8. 具有乙方安全服务项目经验，如护网、安全加固、渗透测试或安全运营项目；\n9. 熟悉网络安全等级保护实施流程及安全合规检查要求；\n10. 持有信息安全相关认证如CISP、CISSP、CEH等者优先。"":"""",
+      ""category"": ""安全工具与平台"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""执行安全基线检查、漏洞扫描与安全加固工作""
+    },
+    {
+      ""name"": ""安全加固"",
+      ""category"": ""安全运营与防护"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""执行安全基线检查、漏洞扫描与安全加固工作""
+    },
+    {
+      ""name"": ""安全日志采集"",
+      ""category"": ""安全运营与防护"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""开展安全日志采集、分析与审计""
+    },
+    {
+      ""name"": ""安全日志分析"",
+      ""category"": ""安全运营与防护"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""开展安全日志采集、分析与审计""
+    },
+    {
+      ""name"": ""安全审计"",
+      ""category"": ""安全运营与防护"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""开展安全日志采集、分析与审计""
+    },
+    {
+      ""name"": ""安全告警规则制定"",
+      ""category"": ""安全运营与防护"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""制定并优化安全告警规则，实现风险的及时发现与预警""
+    },
+    {
+      ""name"": ""风险预警"",
+      ""category"": ""安全运营与防护"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""制定并优化安全告警规则，实现风险的及时发现与预警""
+    },",0,0
+SEC047,网络安全工程师,网络安全,success,第一次提取,prompt_v1,10,通过基础检查,,0,0
+OPS001,高级安全运维工程师,安全运维,failed,,,0,无法检查,"模型输出JSON解析失败：Unterminated string starting at: line 66 column 19 (char 1793)；模型原始输出：{
+  ""skills"": [
+    {
+      ""name"": ""漏洞扫描"",
+      ""category"": ""漏洞与渗透测试"",
+      ""requirement_level"": ""硬性要求"",
+     "": "":
+      ""evidence\"": \""负责开展漏洞管控工作，定期开展漏洞扫描，汇总漏洞扫描结果，组织开展漏洞整改；\n""
+    },
+    {
+      ""name"": ""漏洞复测"",
+      ""category"": ""漏洞与渗透测试"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""负责开展漏洞整改复测工作，验证漏洞整改结果，编制漏洞复测材料；""
+    },
+    {
+      ""name"": ""漏洞整改措施评估"",
+      ""category"": ""漏洞与渗透测试"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""负责对各类漏洞整改方案材料进行审核，评估漏洞整改措施有效性，提供漏洞整改措施建议；""
+    },
+    {
+      ""name"": ""漏洞挖掘"",
+      ""category"": ""漏洞与渗透测试"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""负责开展漏洞渗透测试、挖掘工作，根据漏洞信息，制定漏洞整改措施，协助组织开展漏洞整改工作；""
+    },
+    {
+      ""name"": ""安全情报分析"",
+      ""category"": ""安全运营与防护"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""负责收集网络安全情报，分析研判情报内容，制定防范措施；""
+    },
+    {
+      ""name"": ""安全告警处置"",
+      ""category"": ""安全运营与防护"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""开展安全监测工作，研判分析安全告警信息，协助处置各类安全告警，必要时开展攻击溯源工作；""
+    },
+    {
+      ""name"": ""网络设备配置"",
+      ""category"": ""网络基础与协议"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""具备系统集成或网络设备调试经验，掌握华为、思科、H3C等主流网络产品的配置并能有效处理相应技术问题，具备较强的网络管理和故障处理能力；""
+    },
+    {
+      ""name"": ""操作系统故障分析与处置"",
+      ""category"": ""操作系统与脚本"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""熟悉使用Linux等操作系统日常运维技能，能分析处置各类常见的操作系统故障问题，制定解决方案；""
+    },
+    {
+      ""name"": ""Wireshark"",
+      ""category"": ""安全工具与平台"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""熟练使用Wireshark、Cknife、BurpSuite、Sqlmap",0,0
+OPS002,安全运维工程师,安全运维,success,第一次提取,prompt_v1,8,通过基础检查,,0,0
+OPS003,网络安全运维工程师,安全运维,failed,,,0,无法检查,"模型输出JSON解析失败：Unterminated string starting at: line 62 column 19 (char 1658)；模型原始输出：{
+  ""skills"": [
+    {
+      ""name"": ""路由配置"",
+      ""category"": ""网络基础与协议"",
+      ""requirement_level"": ""硬性要求"",
+     "": "":1.2023,  				
+		""evidence"": ""驻场网络运维，负责路由、交换、防火墙、VPN、负载均衡等设备的配置调优与故障排查""
+    },
+    {
+      ""name"": ""交换配置"",
+      ""category"": ""网络基础与协议"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""驻场网络运维，负责路由、交换、防火和VPN、负载均衡等设备的配置调优与故障排查""
+    },
+    {
+      ""name"": ""防火墙配置"",
+      ""category"": ""安全工具与平台"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""驻场网络运维，负责路由、交换、防火墙、VPN、负载均衡等设备的配置调优与故障排查""
+    },
+    {
+      ""name"": ""VPN配置"",
+      ""category"": ""安全工具与平台"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""驻场网络运维，负责路由、交换、防火墙、VPN、负载均衡等设备的配置调优与故障排查""
+    },
+    {
+      ""name"": ""负载均衡配置"",
+      ""category"": ""安全工具与平台"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""驻场网络运维，负责路由、交换、防火墙、VPN、负载均衡等设备的配置调优与故障排查""
+    },
+    {
+      ""name"": ""IPS/IDS策略配置"",
+      ""category"": ""安全工具与平台"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""熟悉常见网络安全设备（防火墙、IPS/IDS、WAF、态势感知、EDR等）的部署、策略配置与日常维护""
+    },
+    {
+      ""name"": ""WAF策略配置"",
+      ""category"": ""安全工具与平台"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""熟悉常见网络安全设备（防火墙、IPS/IDS、WAF、态势感知、EDR等）的部署、策略配置与日常维护""
+    },
+    {
+      ""name"": ""态势感知策略配置"",
+      ""category"": ""安全工具与平台"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""熟悉常见网络安全设备（防火墙、IPS/IDS、WAF、态势感知、EDR等）的部署、策略配置与日常维护""
+    },
+    {
+      ""name"": ""EDR策略配置"",
+      ""category"": ""安全工具与平台"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""熟悉常见网络安全设备（防火墙、IPS/IDS、",0,0
+OPS004,安全运维工程师（实习）,安全运维,failed,,,0,无法检查,"模型输出JSON解析失败：Unterminated string starting at: line 61 column 7 (char 1695)；模型原始输出：{
+  ""skills"": [
+    {
+      ""name"": ""防火墙配置与维护"",
+      ""category"": ""安全运营与防护"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""负责防火墙、WAF、IDS/IPS、HIDS、防病毒、堡垒机等安全产品的日常维护、策略配置、升级优化及故障处理""
+    },
+    {
+      ""name"": ""WAF配置与维护"",
+      ""category"": ""安全运营与防护"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""负责防火墙、W: WAF、IDS/IPS、HIDS、防病毒、堡垒机等安全产品的日常维护、策略配置、升级优化及故障处理""
+    },
+    {
+      ""name"": ""IDS/IPS配置与维护"",
+      ""category"": ""安全运营与防护"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""负责防火墙、WAF、IDS/IPS、HIDS、防病毒、堡垒机等安全产品的日常维护、策略配置、升级优化及故障处理""
+    },
+    {
+      ""name"": ""HIDS配置与维护"",
+      ""category"": ""安全运营与防护"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""负责防火墙、WAF、IDS/IPS、HIDS、防病毒、堡垒机等安全产品的日常维护、策略配置、升级优化及故障处理""
+    },
+    {
+      ""name"": ""防病毒系统配置与维护"",
+      ""category"": ""安全运营与防护"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""负责防火墙、WAF、IDS/IPS、HIDS、防病毒、堡垒机等安全产品的日常维护、策略配置、升级优化及故障处理""
+    },
+    {
+      ""name"": ""堡垒机配置与维护"",
+      ""category"": ""安全运营与防护"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""负责防火墙、WAF、IDS/IPS、HIDS、防病毒、堡垒机等安全产品的日常维护、策略配置、升级优化及故障处理""
+    },
+    {
+      ""name"": ""SOC监控与分析"",
+      ""category"": ""安全运营与防护"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""负责SOC安全运营中心日常监控，对网络流量、主机、应用等安全日志进行实时分析与研判""
+    },
+    {
+      ""name"": ""网络流量分析"",
+      ""category"": ""安全运营与防护"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""负责SOC安全运营中心日常监控，对网络流量、主机、应用等安全日志进行实时分析与研判""
+    },
+    {
+      ""name"": ""主机安全日志分析"",
+      ""category"": ""安全运营与防护"",
+      ""requ",0,0
+OPS005,安全运维工程师,安全运维,success,第一次提取,prompt_v1,3,通过基础检查,,0,0
+OPS006,安全运维工程师,安全运维,failed,,,0,无法检查,"模型输出JSON解析失败：Unterminated string starting at: line 67 column 19 (char 1737)；模型原始输出：{
+  ""skills"": [
+    {
+      ""name"": ""防火墙"",
+      ""category"": ""网络基础与协议"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""对防火墙、抗DDOS设备、IDS/IPS、WAF、堡垒机等设备有使用经验""
+    },
+    {
+      ""name"": ""抗DDOS设备"",
+      ""category"": ""网络基础与协议"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""对防火墙、抗DD:OS设备、IDS/IPS、WAF、堡垒机等设备有使用经验""
+    },
+    {
+      ""name"": ""IDS/IPS"",
+      ""category"": ""网络基础与协议"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""对防火墙、抗DDOS设备、IDS/IPS、WAF、堡垒机等设备有使用经验""
+    },
+    {
+      ""name"": ""WAF"",
+      ""category"": ""网络基础与协议"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""对防火墙、抗DDOS设备、IDS/IPS、WAF、堡垒机等设备有使用经验""
+    },
+    {
+      ""name"": ""堡垒机"",
+      ""category"": ""网络基础与协议"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""对防火墙、抗DDOS设备、IDS/IPS、WAF、堡垒机等设备有使用经验""
+    },
+    {
+      ""name"": ""安全事件应急响应"",
+      ""category"": ""安全运营与防护"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""对安全事件进行应急响应，及时解决出现的安全问题""
+    },
+    {
+      ""name"": ""漏洞扫描"",
+      ""category"": ""漏洞与渗透测试"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""负责对全省在运传统安全及云网络安全设备运行维护，包括防火墙、VPN、漏洞扫描、IDS、IPS、安全审计等""
+    },
+    {
+      ""name"": ""安全审计"",
+      ""category"": ""安全运营与防护"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""负责对全省在运传统安全及云网络安全设备运行维护，包括防火墙、VPN、漏洞扫描、IDS、IPS、安全审计等""
+    },
+    {
+      ""name"": ""WAF策略调优"",
+      ""category"": ""安全运营与防护"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""负责安全系统WAF、IPS、态势感知系统、日志审计等安全设备的应急技术分析与策略调优工作""
+    },
+    {
+      ""name"": ""IPS策略调优"",
+      ""cate",0,0
+OPS007,安全运维工程师,安全运维,failed,,,0,无法检查,"模型输出JSON解析失败：Unterminated string starting at: line 14 column 7 (char 315)；模型原始输出：{
+  ""skills"": [
+    {
+      ""name"": ""漏洞扫描"",
+      ""category"": ""漏洞与渗透测试"",
+      ""requirement_level"": ""硬性要求"",
+     "": "":
+      ""evidence\"": \""1.3年及以上安全服务相关工作经验，熟练掌握漏洞扫描、日志分析、风险评估、渗透测试、安全加固、攻防演练、应急演练等核心服务流程...\""""
+    },
+    {
+      ""name"": ""日志分析"",
+      ""category"": ""安全运营与防护"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence\"": \""1.3年及以上安全服务相关工作经验，熟练掌握漏洞扫描、日志分析、风险评估、渗透测试、安全加固、攻防演练、应急演练等核心服务流程...\""  \n\""5.开展日志分析工作，及时发现、分析客户侧网络、系统、应用及数据的安全威胁与异常行为...\""  \n\""8.熟练使用Word、Excel、PPT、Visio等办公软件，能独立编制漏洞扫描报告、日志分析报告、风险评估报告、渗透测试报告、安全加固方案等安全服务文档；\""  \n\""10.配合客户完成等保测评、安全审计等专项工作，通过漏洞扫描、风险评估、日志分析等服务支撑合规测评。\""  \""4.熟练使用漏洞扫描工具、渗透测试工具，具备扎实的日志分析能力...\""  \""5.熟悉网络安全、数据安全、应用安全相关技术及行业标准，能独立组织开展攻防演练、应急演练，为客户提供合规咨询与测评配合服务；\""  \n\""10.工作积极主动、细心严谨、踏实负责，责任心与执行力强，具备较强的沟通表达、团队协作能力...\""  \""4.熟练使用漏洞扫描工具、渗透测试工具，具备扎实的日志分析能力...\""  \""5.熟悉网络安全、数据安全、应用安全相关技术及行业标准，能独立组织开展攻防演练、应急演练，为客户提供合规咨询与测评配合服务；\""  \n\""10.工作积极主动、细心严谨、踏实负责，责任心与执行力强，具备较强的沟通表达、团队协作能力...\""  \""4.熟练使用漏洞扫描工具、渗透测试工具，具备扎实的日志分析能力...\""  \""5.熟悉网络安全、数据安全、应用安全相关技术及行业标准，能独立组织开展攻防演练、应急演练，为客户提供合规咨询与测评配合服务；\""  \n\""10.工作积极主动、细心严谨、踏实负责，责任心与执行力强，具备较强的沟通表达、团队协作能力...\""  \""4.熟练使用漏洞扫描工具、渗透测试工具，具备扎实的日志分析能力...\""  \""5.熟悉网络安全、数据安全、应用安全相关技术及行业标准，能独立组织开展攻防演练、应急演练，为客户提供合规咨询与测评配合服务；\""  \n\""10.工作积极主动、细心严谨、踏实负责，责任心与执行力强，具备较强的沟通表达、团队协作能力...\""  \""4.熟练使用漏洞扫描工具、渗透测试工具，具备扎实的日志分析能力...\""  \""5.熟悉网络安全、数据安全、应用安全相关技术及行业标准，能独立组织开展攻防",0,0
+OPS008,信息化安全工程师,安全运维,failed,,,0,无法检查,"模型输出JSON解析失败：Unterminated string starting at: line 65 column 19 (char 1803)；模型原始输出：{
+  ""skills"": [
+    {
+      ""name"": ""Windows安全配置与加固"",
+      ""category"": ""操作系统与脚本"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""熟悉Windows、Linux、Unix等主流操作系统的安全配置与加固""
+    },
+    {
+      ""name"": ""Linux安全配置与加固"",
+      ""category"": ""操作系统与脚: 1. 熟悉Windows、Linux、Unix等主流操作系统的安全配置与加固，掌握数据库MySQL、Oracle等、Web服务器Apache、Nginx等的安全运维技巧；""
+    },
+    {
+      ""name"": ""Unix安全配置与加固"",
+      ""category"": ""操作系统与脚本"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""熟悉Windows、Linux、Unix等主流操作系统的安全配置与加固""
+    },
+    {
+      ""name"": ""MySQL安全运维技巧"",
+      ""category"": ""数据库与数据安全"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""掌握数据库MySQL、Oracle等、Web服务器Apache、Nginx等的安全运维技巧；""
+    },
+    {
+      ""name"": ""Oracle安全运维技巧"",
+      ""category"": ""数据库与数据安全"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""掌握数据库MySQL、Oracle等、Web服务器Apache、Nginx等的安全运维技巧；""
+    },
+    {
+      ""name"": ""Apache安全运维技巧"",
+      ""category"": ""网络基础与协议"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""掌握数据库MySQL、Oracle等、Web服务器Apache、Nginx等的安全运维技巧；""
+    },
+    {
+      ""name"": ""Nginx安全运维技巧"",
+      ""category"": ""网络基础与协议"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""掌握数据库MySQL、Oracle等、Web服务器Apache、Nginx等的安全运维技巧；""
+    },
+    {
+      ""name"": ""加密解密技术"",
+      ""category"": ""通用安全能力"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""掌握加密解密技术、数据备份与恢复技术，能够保障公司核心数据的安全存储与应急恢复；""
+    },
+    {
+      ""name"": ""数据备份与恢复技术"",
+      ""category"": ""通用安全能力"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""掌握加密解密技术、数据备份与恢复技术，能够保障公司核心数",0,0
+OPS009,安全运维工程师,安全运维,success,第一次提取,prompt_v1,5,通过基础检查,,0,0
+OPS010,安全运维工程师,安全运维,success,第一次提取,prompt_v1,8,通过基础检查,,0,0
+OPS011,安服运维工程师,安全运维,success,第一次提取,prompt_v1,10,通过基础检查,,0,0
+OPS012,IT信息安全工程师,安全运维,failed,,,0,无法检查,"模型输出JSON解析失败：Unterminated string starting at: line 61 column 19 (char 1638)；模型原始输出：{
+  ""skills"": [
+    {
+      ""name"": ""TCP/IP协议栈"",
+      ""category"": ""网络基础与协议"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""扎实的计算机与网络基础，理解TCP/IP协议栈、常见安全漏洞原理""
+    },
+    {
+      ""name"": ""安全漏洞原理"",
+      ""category"": ""漏洞与渗透测试"",
+      ""requirement_level"": ""硬性要求"",
+      ""e: evidence"": ""扎实的计算机与网络基础，理解TCP/IP协议栈、常见安全漏洞原理""
+    },
+    {
+      ""name"": ""路由器部署维护"",
+      ""category"": ""网络基础与协议"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""熟悉路由器、防火墙、交换机等网络设备，具备部署、维护、安全防护能力""
+    },
+    {
+      ""name"": ""防火墙部署维护"",
+      ""category"": ""网络基础与协议"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""熟悉路由器、防火墙、交换机等网络设备，具备部署、维护、安全防护能力""
+    },
+    {
+      ""name"": ""交换机部署维护"",
+      ""category"": ""网络基础与协议"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""熟悉路由器、防火墙、交换机等网络设备，具备部署、维护、安全防护能力""
+    },
+    {
+      ""name"": ""防病毒软件部署维护"",
+      ""category"": ""安全工具与平台"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""负责交换机、防火墙、防病毒软件、EDR、VPN、堡垒机、日志审计等网络安全设备和安全平台的规划、部署、运维、策略优化""
+    },
+    {
+      ""name"": ""EDR部署维护"",
+      ""category"": ""安全工具与平台"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""负责交换机、防火墙、防病毒软件、EDR、VPN、堡垒机、日志审计等网络安全设备和安全平台的规划、部署、运维、策略优化""
+    },
+    {
+      ""name"": ""VPN部署维护"",
+      ""category"": ""网络基础与协议"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""负责交换机、防火墙、防病毒软件、EDR、VPN、堡垒机、日志审计等网络安全设备和安全平台的规划、部署、运维、策略优化""
+    },
+    {
+      ""name"": ""堡垒机部署维护"",
+      ""category"": ""安全工具与平台"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""负责交换机、防火墙、防病毒软件、EDR、VPN、堡垒机、日志审计等网络安全设备和安全平",0,0
+OPS013,安全运维岗位,安全运维,failed,,,0,无法检查,"模型输出JSON解析失败：Unterminated string starting at: line 14 column 7 (char 307)；模型原始输出：{
+  ""skills"": [
+    {
+      ""name"": ""Linux操作系统"",
+      ""category"": ""操作系统与脚本"",
+      ""requirement_level"": ""硬性要求"",
+     "": "":
+      ""evidence\"": \""熟悉Linux操作系统、网络基础架构，了解容器化技术（K8S），能应对基础运维场景中的安全相关问题；\n""
+    },
+    {
+      ""name"": ""Shell编程语言"",
+      ""category"": ""编程与开发"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence\"": \""熟悉Python/Shell等至少一门编程语言，能独立编写运维脚本，提升运维效率；\n\""  // 这里原文是“Python/Shell”，所以应该拆成两个技能项？但题目说同一技能只保留一次。注意：这里需要严格按原文提取，且不能推测。原文提到的是“Python/Shell等至少一门编程语言”，所以可以认为是明确提到了Shell作为一项技能（因为它是被列举的）。不过根据要求，要简洁规范，可能合并为“Shell”或“Shell编程”。但题目说“只能提取原文明确提及的技能”，这里原文明确写了“Shell”，所以应该保留。但是注意：在中文中，“Shell”通常指shell脚本语言，所以可以命名为“Shell脚本”或者直接“Shell”。不过根据要求，要简洁规范，且避免整句复制。我决定用“Shell编程语言”作为技能名称？但原文是“Python/Shell”，可能更准确的是提取为“Shell（命令行）”或类似。但是题目说：技能名称简洁、规范，避免整句复制。这里为了严格，我们看原文中明确提到的技能点：在任职要求第2条：“熟悉Python/Shell等至少一门编程语言”。所以可以认为是两个技能：Python和Shell。但题目要求同一技能只保留一次，且不能推测。所以应该拆成两项？但是问题描述说“只能提取原文明确提及的技能”，这里原文提到了“Shell”作为一项技能（虽然它被放在了“Python/Shell”的组合中）。不过，在中文招聘JD中，“Shell”通常指shell脚本语言，所以可以认为是明确提到的。但为了严格遵循要求：不能推测，且要提取原文明确出现的。这里我决定保留为两项？但是题目说同一技能只保留一次。注意：问题描述中“同一技能只保留一次”，所以如果原文提到了多个同类项，我们只取一个代表项（比如这里Python和Shell都属于编程语言，但要求是每个技能单独提取）。不过仔细看要求：“只能提取原文明确提及的技能”。在JD中，它说“熟悉Python/Shell等至少一门编程语言”，这表示至少会其中一种。所以严格来说，这个描述并没有明确指定哪一种（可能两种），但是题目要求：不能推测。因此，我决定不把“Python”和“Shell”拆成两个独立的技能项，因为原文没有说具体是哪一个，而是说“至少一门”。但问题在于，题目要求提取明确出现的专业技能。这里原文出现了“Shell”，所以可以认为是一个明确提到的技能（虽然它被放在了组合中）。为了安全起见，我参考类似案例：在招聘JD中，“熟悉Python/Shell”通常",0,0
+OPS014,安全运维工程师,安全运维,success,第一次提取,prompt_v1,6,通过基础检查,,0,0
+OPS015,安全运维工程师,安全运维,success,第一次提取,prompt_v1,9,通过基础检查,,0,0
+OPS016,运维安全工程师,安全运维,success,第二次重试,prompt_v2,1,需要人工复核,1项技能缺少原文证据,1,0
+OPS017,网络安全运维工程师,安全运维,success,第一次提取,prompt_v1,8,通过基础检查,,0,0
+OPS018,安全运维工程师,安全运维,success,第一次提取,prompt_v1,7,通过基础检查,,0,0
+OPS019,安全运维工程师,安全运维,failed,,,0,无法检查,"模型输出JSON解析失败：Expecting property name enclosed in double quotes: line 70 column 6 (char 1779)；模型原始输出：{
+  ""skills"": [
+    {
+      ""name"": ""安全事件监控"",
+      ""category"": ""安全运营与防护"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""负责安全事件监控、分析、处置及溯源，响应网络安全事件如入侵、漏洞、恶意代码等""
+    },
+    {
+      ""name"": ""SIEM安全信息与事件管理"",
+      ""category"": ""安全工具与平台"",
+     "": "":
+      ""requirement_level\"": \""硬性要求\"""",
+      ""evidence"": ""管理SIEM安全信息与事件管理、IDS/IPS、EDR等安全设备""
+    },
+    {
+      ""name"": ""IDS/IPS"",
+      ""category"": ""安全工具与平台"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""管理SIEM安全信息与事件管理、IDS/IPS、EDR等安全设备""
+    },
+    {
+      ""name"": ""EDR"",
+      ""category"": ""安全工具与平台"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""管理SIEM安全信息与事件管理、IDS/IPS、EDR等安全设备""
+    },
+    {
+      ""name"": ""防火墙配置维护"",
+      ""category"": ""网络基础与协议"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""维护防火墙、WAF、VPN、零信任、安全运营中心等安全基础设施的策略配置与优化""
+    },
+    {
+      ""name"": ""WAF配置维护"",
+      ""category"": ""网络基础与协议"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""维护防火墙、WAF、VPN、零信任、安全运营中心等安全基础设施的策略配置与优化""
+    },
+    {
+      ""name"": ""VPN配置维护"",
+      ""category"": ""网络基础与协议"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""维护防火墙、WAF、VPN、零信任、安全运营中心等安全基础设施的策略配置与优化""
+    },
+    {
+      ""name"": ""零信任配置维护"",
+      ""category"": ""网络基础与协议"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""维护防火墙、WAF、VPN、零信任、安全运营中心等安全基础设施的策略配置与优化""
+    },
+    {
+      ""name"": ""安全运营中心配置维护"",
+      ""category"": ""网络基础与协议"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""维护防火墙、WAF、VPN、零信任、安全运营中心等安全基础设施的策略配置与优化""
+    },
+    {
+      ""name"": ""系统/网络架构安",0,0
+OPS020,网络安全运维工程师,安全运维,failed,,,0,无法检查,"模型输出JSON解析失败：Unterminated string starting at: line 60 column 19 (char 1635)；模型原始输出：{
+  ""skills"": [
+    {
+      ""name"": ""防火墙配置"",
+      ""category"": ""安全工具与平台"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""负责防火墙、WAF、堡垒机、IDS/IPS、态势感知、EDR、日志审计等安全设备日常巡检、策略配置、版本升级、故障排查""
+    },
+    {
+      ""name"": ""WAF配置"",
+      ""category"": ""安全工具与平台"",
+     "": "":
+      ""requirement_level\"": \""硬性要求\"""",
+      ""evidence"": ""负责防火墙、WAF、堡垒机、IDS/IPS、态势感知、EDR、日志审计等安全设备日常巡检、策略配置、版本升级、故障排查""
+    },
+    {
+      ""name"": ""堡垒机配置"",
+      ""category"": ""安全工具与平台"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""负责防火墙、WAF、堡垒机、IDS/IPS、态势感知、EDR、日志审计等安全设备日常巡检、策略配置、版本升级、故障排查""
+    },
+    {
+      ""name"": ""IDS/IPS配置"",
+      ""category"": ""安全工具与平台"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""负责防火墙、WAF、堡垒机、IDS/IPS、态势感知、EDR、日志审计等安全设备日常巡检、策略配置、版本升级、故障排查""
+    },
+    {
+      ""name"": ""态势感知配置"",
+      ""category"": ""安全工具与平台"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""负责防火墙、WAF、堡垒机、IDS/IPS、态势感知、EDR、日志审计等安全设备日常巡检、策略配置、版本升级、故障排查""
+    },
+    {
+      ""name"": ""EDR配置"",
+      ""category"": ""安全工具与平台"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""负责防火墙、WAF、堡垒机、IDS/IPS、态势感知、EDR、日志审计等安全设备日常巡检、策略配置、版本升级、故障排查""
+    },
+    {
+      ""name"": ""日志审计配置"",
+      ""category"": ""安全工具与平台"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""负责防火墙、WAF、堡垒机、IDS/IPS、态势感知、EDR、日志审计等安全设备日常巡检、策略配置、版本升级、故障排查""
+    },
+    {
+      ""name"": ""7×24小时安全告警监控"",
+      ""category"": ""安全运营与防护"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""7×24小时安全告警监控、日志分析、威胁研判""
+    },
+    {
+      ""name"": ""日志分析"",
+      ""category"": ""安全运营与防",0,0
+OPS021,安全运维工程师（MJ004235）,安全运维,success,第一次提取,prompt_v1,10,通过基础检查,,0,0
+OPS022,信息安全运维工程师,安全运维,failed,,,0,无法检查,"模型输出JSON解析失败：Unterminated string starting at: line 92 column 19 (char 1871)；模型原始输出：{
+  ""skills"": [
+    {
+      ""name"": ""网络边界配置"",
+      ""category"": ""网络基础与协议"",
+      ""requirement_level"": ""硬性要求"",
+     "": "":1.2023,  
+
+
+
+
+
+
+
+
+""evidence"": ""负责网络边界、防火墙与VPN配置""
+    },
+    {
+      ""name"": ""防火墙配置"",
+      ""category"": ""网络基础与协议"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""负责网络边界、防火墙与VPN配置""
+    },
+    {
+      ""name"": ""VPN配置"",
+      ""category"": ""网络基础与协议"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""负责网络边界、防火墙与VPN配置""
+    },
+    {
+      ""name"": ""云主机基线加固"",
+      ""category"": ""安全运营与防护"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""对云主机及内网服务器开展基线加固""
+    },
+    {
+      ""name"": ""漏洞扫描"",
+      ""category"": ""漏洞与渗透测试"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""对云主机及内网服务器开展基线加固、漏洞扫描与补丁管理""
+    },
+    {
+      ""name"": ""补丁管理"",
+      ""category"": ""安全运营与防护"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""对云主机及内网服务器开展基线加固、漏洞扫描与补丁管理""
+    },
+    {
+      ""name"": ""日志审计"",
+      ""category"": ""安全运营与防护"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""落实日志审计与入侵检测""
+    },
+    {
+      ""name"": ""入侵检测"",
+      ""category"": ""安全运营与防护"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""落实日志审计与入侵检测""
+    },
+    {
+      ""name"": ""安全告警处理"",
+      ""category"": ""安全运营与防护"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""处理安全告警并定期加固""
+    },
+    {
+      ""name"": ""服务器基线加固"",
+      ""category"": ""安全运营与防护"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""对云主机及内网服务器开展基线加固""
+    },
+    {
+      ""name"": ""敏感文件分级"",
+      ""category"": ""数据安全"",
+      ""requirement_level"": ""硬",0,0
+OPS023,安全运维工程师,安全运维,failed,,,0,无法检查,"模型输出JSON解析失败：Unterminated string starting at: line 65 column 19 (char 1708)；模型原始输出：{
+  ""skills"": [
+    {
+      ""name"": ""Kubernetes集群安全运维"",
+      ""category"": ""云与容器安全"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""负责公司业务系统、Kubernetes集群及微服务环境的安全运维与风险治理""
+    },
+    {
+      ""name"": ""漏洞管理流程建设"",
+      ""category"": ""安全运营与防护"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""建设并优化漏洞管理流程，推动漏洞扫描、风险评估、修复跟踪和闭环验证""
+    },
+    {
+      ""name"": ""主机安全基线检查与加固"",
+      ""category"": ""云与容器安全"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""负责主机、容器、K8s、中间件、数据库等安全基线检查与加固""
+    },
+    {
+      ""name"": ""容器安全基线检查与加固"",
+      ""category"": ""云与容器安全"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""负责主机、容器、K8s、中间件、数据库等安全基线检查与加固""
+    },
+    {
+      ""name"": ""中间件安全基线检查与加固"",
+      ""category"": ""云与容器安全"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""负责主机、容器、K8s、中间件、数据库等安全基线检查与加固""
+    },
+    {
+      ""name"": ""数据库安全基线检查与加固"",
+      ""category"": ""云与容器安全"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""负责主机、容器、K8s、中间件、数据库等安全基线检查与加固""
+    },
+    {
+      ""name"": ""SAST/DAST/SCA工具应用"",
+      ""category"": ""安全工具与平台"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""参与CI/CD安全建设，推动SAST/DAST/SCA、镜像扫描、IaC扫描等DevSecOps能力落地""
+    },
+    {
+      ""name"": ""镜像扫描"",
+      ""category"": ""安全工具与平台"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""参与CI/CD安全建设，推动SAST/DAST/SCA、镜像扫描、IaC扫描等DevSecOps能力落地""
+    },
+    {
+      ""name"": ""IaC扫描"",
+      ""category"": ""安全工具与平台"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""参与CI/CD安全建设，推动SAST/DAST/SCA、镜像扫描、IaC扫描等DevSecOps能力落地""
+    },
+    {
+ ",0,0
+OPS024,网络安全服务工程师,安全运维,success,第一次提取,prompt_v1,8,通过基础检查,,0,0
+OPS025,网络安全运维工程师,安全运维,failed,,,0,无法检查,"模型输出JSON解析失败：Unterminated string starting at: line 66 column 28 (char 1766)；模型原始输出：{
+  ""skills"": [
+    {
+      ""name"": ""TCP/IP协议"",
+      ""category"": ""网络基础与协议"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""精通TCP/IP协议、路由交换原理""
+    },
+    {
+      ""name"": ""路由交换原理"",
+      ""category"": ""网络基础与协议"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""精通TCP/IP协议、路由交换原理""
+    },
+    {
+      ""name"": ""防火墙配置与运维"",
+      ""category"": ""安全工具与平台"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""掌握防火墙、VPN、IDS/IPS、WAF、堡垒机、日志审计、漏洞扫描等安全设备/工具的部署、配置与运维""
+    },
+    {
+      ""name"": ""IDS/IPS配置与运维"",
+      ""category"": ""安全工具与平台"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""掌握防火墙、VPN、IDS/IPS、WAF、堡垒机、日志审计、漏洞扫描等安全设备/工具的部署、配置与运维""
+    },
+    {
+      ""name"": ""WAF配置与运维"",
+      ""category"": ""安全工具与平台"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""掌握防火墙、VPN、IDS/IPS、WAF、堡垒机、日志审计、漏洞扫描等安全设备/工具的部署、配置与运维""
+    },
+    {
+      ""name"": ""堡垒机配置与运维"",
+      ""category"": ""安全工具与平台"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""掌握防火墙、VPN、IDS/IPS、WAF、堡垒机、日志审计、漏洞扫描等安全设备/工具的部署、配置与运维""
+    },
+    {
+      ""name"": ""日志审计配置与运维"",
+      ""category"": ""安全工具与平台"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""掌握防火墙、VPN、IDS/IPS、WAF、堡垒机、日志审计、漏洞扫描等安全设备/工具的部署、配置与运维""
+    },
+    {
+      ""name"": ""漏洞扫描配置与运维"",
+      ""category"": ""漏洞与渗透测试"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""掌握防火墙、VPN、IDS/IPS、WAF、堡垒机、日志审计、漏洞扫描等安全设备/工具的部署、配置与运维""
+    },
+    {
+      ""name"": ""Windows系统运维"",
+      ""category"": ""操作系统与脚本"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""熟练掌握Windows、Linux系统运维及数据",0,0
+OPS026,安全运维工程师,安全运维,success,第一次提取,prompt_v1,10,通过基础检查,,0,0
+OPS027,安全运维工程师,安全运维,success,第一次提取,prompt_v1,0,需要人工复核,技能列表为空,0,0
+OPS028,网络安全运维工程师（汾阳）,安全运维,success,第一次提取,prompt_v1,6,通过基础检查,,0,0
+OPS029,安全运维工程师,安全运维,success,第一次提取,prompt_v1,8,通过基础检查,,0,0
+OPS030,运维安全工程师,安全运维,success,第一次提取,prompt_v1,6,通过基础检查,,0,0
+OPS031,网络安全工程师,安全运维,failed,,,0,无法检查,"模型输出JSON解析失败：Unterminated string starting at: line 67 column 19 (char 1713)；模型原始输出：{
+  ""skills"": [
+    {
+      ""name"": ""防火墙运维"",
+      ""category"": ""安全工具与平台"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""定期对防火墙、IDS/IPS、WAF、杀毒软件、漏洞扫描器等设备进行巡检""
+    },
+    {
+      ""name"": ""IDS/IPS运维"",
+      ""category"": ""安全工具与平台"",
+      ""requirement_level"": ""硬性要求"",
+      ""e: evidence"": ""定期对防火墙、IDS/IPS、WAF、杀毒软件、漏洞扫描器等设备进行巡检""
+    },
+    {
+      ""name"": ""WAF运维"",
+      ""category"": ""安全工具与平台"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""定期对防火墙、IDS/IPS、WAF、杀毒软件、漏洞扫描器等设备进行巡检""
+    },
+    {
+      ""name"": ""杀毒软件运维"",
+      ""category"": ""安全工具与平台"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""定期对防火墙、IDS/IPS、WAF、杀毒软件、漏洞扫描器等设备进行巡检""
+    },
+    {
+      ""name"": ""漏洞扫描器运维"",
+      ""category"": ""安全工具与平台"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""定期对防火墙、IDS/IPS、WAF、杀毒软件、漏洞扫描器等设备进行巡检""
+    },
+    {
+      ""name"": ""病毒库更新"",
+      ""category"": ""安全工具与平台"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""定期对防火墙、IDS/IPS、WAF、杀毒软件、漏洞扫描器等设备进行巡检，更新病毒库、特征库与安全策略""
+    },
+    {
+      ""name"": ""特征库更新"",
+      ""category"": ""安全工具与平台"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""定期对防火墙、IDS/IPS、WAF、杀毒软件、漏洞扫描器等设备进行巡检，更新病毒库、特征库与安全策略""
+    },
+    {
+      ""name"": ""安全策略更新"",
+      ""category"": ""安全工具与平台"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""定期对防火墙、IDS/IPS、WAF、杀毒软件、漏洞扫描器等设备进行巡检，更新病毒库、特征库与安全策略""
+    },
+    {
+      ""name"": ""网络流量监控"",
+      ""category"": ""安全运营与防护"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""监控网络流量与安全日志""
+    },
+    {
+      ""name"": ""安全日志审计"",
+      ""ca",0,0
+OPS032,网络信息安全运维工程师,安全运维,success,第一次提取,prompt_v1,5,通过基础检查,,0,0
+OPS033,IT运维与安全工程师,安全运维,failed,,,0,无法检查,"模型输出JSON解析失败：Unterminated string starting at: line 50 column 19 (char 1609)；模型原始输出：{
+  ""skills"": [
+    {
+      ""name"": ""VLAN分区"",
+      ""category"": ""网络基础与协议"",
+      ""requirement_level"": ""硬性要求"",
+     "": 网络：负责多地站点的网络规划与运维，包括VLAN分区、防火墙策略、站点间加密组网（WireGuard/IPSec）、远程办公VPN、双线路冗余。"":"""",
+      ""evidence"": ""网络：负责多地站点的网络规划与运维，包括VLAN分区、防火墙策略、站点间加密组网（WireGuard/IPSec）、远程办公VPN、双线路冗余。""
+    },
+    {
+      ""name"": ""防火墙策略"",
+      ""category"": ""网络基础与协议"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""网络：负责多地站点的网络规划与运维，包括VLAN分区、防火墙策略、站点间加密组网（WireGuard/IPSec）、远程办公VPN、双线路冗余。""
+    },
+    {
+      ""name"": ""站点间加密组网（WireGuard/IPSec）"",
+      ""category"": ""网络基础与协议"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""网络：负责多地站点的网络规划与运维，包括VLAN分区、防火墙策略、站点间加密组网（WireGuard/IPSec）、远程办公VPN、双线路冗余。""
+    },
+    {
+      ""name"": ""远程办公VPN"",
+      ""category"": ""网络基础与协议"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""网络：负责多地站点的网络规划与运维，包括VLAN分区、防火墙策略、站点间加密组网（WireGuard/IPSec）、远程办公VPN、双线路冗余。""
+    },
+    {
+      ""name"": ""双线路冗余"",
+      ""category"": ""网络基础与协议"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""网络：负责多地站点的网络规划与运维，包括VLAN分区、防火墙策略、站点间加密组网（WireGuard/IPSec）、远程办公VPN、双线路冗余。""
+    },
+    {
+      ""name"": ""Proxmox/VMware/KVM"",
+      ""category"": ""虚拟化平台"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""服务器与虚拟化：运维虚拟化平台（Proxmox/VMware/KVM）和Linux、Windows服务器，负责系统加固、补丁、容量与高可用。""
+    },
+    {
+      ""name"": ""Linux服务器维护"",
+      ""category"": ""操作系统与脚本"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""服务器与虚拟化：运维虚拟化平台（Proxmox/VMware/KVM）和Linux、Windows服务器，负责系统加固、补丁、容量与高可用。""
+    },
+    {
+      """,0,0
+OPS034,网络安全工程师,安全运维,success,第一次提取,prompt_v1,6,通过基础检查,,0,0
+OPS035,驻场安全运维工程师,安全运维,success,第一次提取,prompt_v1,9,需要人工复核,1项证据未能在原文中匹配,0,1
+OPS036,网络安全驻场运维工程师,安全运维,success,第一次提取,prompt_v1,8,需要人工复核,4项证据未能在原文中匹配,0,4
+OPS037,安全服务工程师（沈阳）派遣岗位,安全运维,success,第一次提取,prompt_v1,4,通过基础检查,,0,0
+OPS038,网络安全运维工程师,安全运维,success,第一次提取,prompt_v1,16,通过基础检查,,0,0
+OPS039,安全运维工程师 (MJ004235),安全运维,success,第一次提取,prompt_v1,8,通过基础检查,,0,0
+OPS040,安全运维工程师,安全运维,success,第二次重试,prompt_v2,2,需要人工复核,1项技能缺少原文证据,1,0
+OPS041,信息安全与运维管理岗,安全运维,success,第一次提取,prompt_v1,10,通过基础检查,,0,0
+OPS042,网络安全运维工程师,安全运维,success,第一次提取,prompt_v1,8,通过基础检查,,0,0
+OPS043,安全运维工程师,安全运维,failed,,,0,无法检查,"模型输出JSON解析失败：Unterminated string starting at: line 37 column 19 (char 1611)；模型原始输出：{
+  ""skills"": [
+    {
+      ""name"": ""安全系统策略维护"",
+      ""category"": ""安全运营与防护"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""协助完成安全系统策略维护、告警调优、安全资产管理维护""
+    },
+    {
+      ""name"": ""告警调优"",
+      ""category"": ""安全运营与防护"",
+      ""requirement: 1. 熟悉常见攻击和防御方法，具有一定的漏洞挖掘和分析能力；熟悉系统、网络以及应用相关的安全攻防知识。2. 掌握系统安全配置，熟悉常见网络攻击和预防方法；熟悉各类网络安全设施，如防火墙、VPN、IPS、WAF、ADS、防病毒、上网行为管理系统等。3. 了解主流Web安全技术，包括SQL注入、XSS、CSRF等；能对业务系统实施安全测试、风险评估和安全加固。要求：1. 只能提取原文明确提及的技能，不得推测。2. 技能名称简洁、规范，避免整句复制。3. 每项技能必须提供原文证据。4. 同一技能只保留一次。5. 学历、年龄、工作年限、沟通能力不属于专业技术技能。6. requirement_level只能是：硬性要求、优先要求、未明确。7. 不要因为技能比较宽泛就直接遗漏，例如网络安全基础知识、安全管理、风险评估等明确出现的专业能力也可以提取。8. 没有技能时才返回空数组。技能类别从以下范围选择：网络基础与协议操作系统与脚本编程与开发安全标准与合规安全工具与平台漏洞与渗透测试安全运营与防护云与容器安全数据库与数据安全通用安全能力其他严格返回JSON，不要输出其他文字。格式：{ \""skills\"": [ { \""name\"": \""技能名称\"", \""category\"": \""技能类别\"", \""requirement_level\"": \""硬性要求\"", \""evidence\"": \""原文证据\"" } ], \""education\"": \""\"", \""experience\"": \""\"", \""certificates\"": [], \""responsibilities_summary\"": \""\"", \""main_technical_directions\"": [] }"":"""",
+      ""evidence"": ""协助完成安全系统策略维护、告警调优、安全资产管理维护""
+    },
+    {
+      ""name"": ""安全资产管理维护"",
+      ""category"": ""安全运营与防护"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""协助完成安全系统策略维护、告警调优、安全资产管理维护""
+    },
+    {
+      ""name"": ""日常巡检"",
+      ""category"": ""安全运维与防护"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""开展日常巡检、资产梳理、漏洞扫描、渗透测试、网络问题解决等""
+    },
+    {
+      ""name"": ""资产梳理"",
+      ""category"": ""安全运维与防护"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""开展日常巡检、资产梳理、漏洞扫描、渗透测试、网络问题解决等""
+    },",0,0
+OPS044,信息安全运维工程师,安全运维,success,第一次提取,prompt_v1,9,需要人工复核,6项证据未能在原文中匹配,0,6
+OPS045,安全运维工程师,安全运维,success,第一次提取,prompt_v1,3,需要人工复核,1项证据未能在原文中匹配,0,1
+PNT001,渗透测试工程师,渗透测试,success,第一次提取,prompt_v1,8,通过基础检查,,0,0
+PNT002,渗透测试工程师（中级）,渗透测试,success,第一次提取,prompt_v1,11,通过基础检查,,0,0
+PNT003,高级安全攻防工程师,渗透测试,success,第一次提取,prompt_v1,0,需要人工复核,技能列表为空,0,0
+PNT004,渗透测试工程师,渗透测试,failed,,,0,无法检查,"模型输出JSON解析失败：Unterminated string starting at: line 14 column 7 (char 313)；模型原始输出：{
+  ""skills"": [
+    {
+      ""name"": ""渗透测试"",
+      ""category"": ""漏洞与渗透测试"",
+      ""requirement_level"": ""硬性要求"",
+     "": "":
+      ""evidence\"": \""根据项目范围设计并执行渗透测试方案，包括信息收集、漏洞识别、漏洞利用、权限提升、横向移动、数据访问验证及影响评估；\n""
+    },
+    {
+      ""name"": ""Web/API安全测试"",
+      ""category"": ""漏洞与渗透测试"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence\"": \""对 Web/API、网络设备、服务器、云平台、Active Directory、无线网络及移动应用等目标进行安全测试；\n\""  # 这里可能有格式问题，需要修正为正确的JSON结构和字符串转义。但根据规则，我应该只提取明确出现的技能，并且确保每个项都符合要求。\n\nLet me re-examine the JD to extract skills that are explicitly mentioned.\n\nFrom the JD:\n- \""渗透测试\"" is mentioned in the first bullet point as part of the job responsibilities.\n- \""Web/API安全测试\"" is mentioned in the second bullet point (as \""对 Web/API... 进行安全测试\"")\n- Tools: Burp Suite, Nmap, Metasploit, Nessus, Kali Linux\n- Vulnerabilities: SQL注入, XSS, CSRF, Command Execution, File Upload, SSRF, etc.\n- Frameworks: OWASP Top 10, MITRE ATT&CK\n- Scripting languages: Python, PowerShell, Bash, JavaScript\n- Certifications: OSCP, OSWE, OSEP, CREST CRT/CCT, GPEN, GWAPT, CEH\n\nLet me extract each skill with evidence:\n\n1. \""渗透测试\"" - from the first bullet point (岗位职责：1)\n2. \""Web/API安全测试\"" - from the second bullet point (岗位职责：2)\n3. \""网络设备安全测试\"" - from the second bullet point\n4. \""服务器安全测试\"" - from the second bullet point\n5. \""云平台安全测试\"" - from the second bullet point\n6. \""Active Directory安全测试\"" - from the second bullet point\n7. \""无线网络安全测试\"" - from the second bullet point\n8. \""移动应用安全测试\"" - from the second bullet point\n9.",0,0
+PNT005,信息安全工程师（渗透测试）,渗透测试,success,第一次提取,prompt_v1,7,通过基础检查,,0,0
+PNT006,Web安全工程师,渗透测试,failed,,,0,无法检查,"模型输出JSON解析失败：Unterminated string starting at: line 14 column 7 (char 304)；模型原始输出：{
+  ""skills"": [
+    {
+      ""name"": ""Web应用渗透测试"",
+      ""category"": ""漏洞与渗透测试"",
+      ""requirement_level"": ""硬性要求"",
+     "": "":
+      ""evidence\"": \""拥有3-5年及以上渗透测试实战经验，熟悉Web应用、服务器、网络设备等多场景的渗透测试流程与方法。""
+    },
+    {
+      ""name"": ""服务器渗透测试"",
+      ""category"": ""漏洞与渗透测试"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence\"": \""拥有3-5年及以上渗透测试实战经验，熟悉Web应用、服务器、网络设备等多场景的渗透测试流程与方法。\""  // 这里可能有错误，需要检查原文证据是否准确对应到服务器渗透测试，但根据JD描述，这里应该属于硬性要求且明确提及了服务器渗透测试场景，所以保留为硬性要求并引用正确证据句段（注意：原文中是“Web应用、服务器、网络设备等多场景”，因此服务器渗透测试是明确提到的技能点）  // 但是，根据规则，同一技能只保留一次。这里需要判断是否属于同一个技能？可能应该合并成一个技能项，但JD里提到了多个场景，所以按不同技能提取（不过问题要求只能从原文明确出现的专业技能，且不能推测）。实际上，在“任职要求”第1点中提到的“熟悉Web应用、服务器、网络设备等多场景的渗透测试流程与方法”，这里可以视为三个不同的技能：Web应用渗透测试、服务器渗透测试、网络设备渗透测试。但根据问题描述，需要提取明确出现的专业技能名称，并且不能推测。所以这里可能要拆分为三项？不过题目要求“同一技能只保留一次”。因此，我决定按原文中提到的场景来提取为三个不同的技能项（因为每个场景都是独立的技术点），但是JD里写的是“熟悉...多场景”，所以需要看是否明确提到了具体技能名称。在本题中，可能更倾向于将整个句子作为证据，但根据要求，要简洁规范的技能名称。这里我重新思考：问题要求是提取原文明确出现的专业技能。在JD中，“Web应用渗透测试”、“服务器渗透测试”和“网络设备渗透测试”都是明确提到的场景（虽然没有直接说“网络设备”，但提到了“网络设备等多场景”），所以应该拆分为三个技能项？不过，题目要求是“只能提取原文明确提及的技能”。在JD中，第1点任职要求里写的是：“熟悉Web应用、服务器、网络设备等多场景的渗透测试流程与方法。” 这里的“Web应用”、“服务器”、“网络设备”都是具体的场景，所以可以视为三个不同的技能。但问题在于，是否要拆分为三项？根据规则：同一技能只保留一次。这里可能需要判断为三个独立的技能项（因为原文明确提到了这三个具体的技术领域）。不过，在实际操作中，为了符合“简洁、规范”，且避免过度拆分，我决定将整个句子作为证据，但技能名称统一为“多场景渗透测试”？ 但是题目要求不能推测。所以这里可能需要谨慎处理：根据问题描述，要提取明确出现的技能，原文中并没有直接说“Web",0,0
+PNT007,软件测评工程师（网络安全项目经理-成都）,渗透测试,success,第一次提取,prompt_v1,5,通过基础检查,,0,0
+PNT008,渗透测试工程师（短期驻地）,渗透测试,success,第一次提取,prompt_v1,5,通过基础检查,,0,0
+PNT009,安服工程师,渗透测试,success,第一次提取,prompt_v1,3,通过基础检查,,0,0
+PNT010,信息安全测评/研究工程师,渗透测试,success,第一次提取,prompt_v1,6,通过基础检查,,0,0
+PNT011,安全服务工程师（实习）,渗透测试,failed,,,0,无法检查,"模型输出JSON解析失败：Expecting property name enclosed in double quotes: line 78 column 29 (char 1841)；模型原始输出：{
+  ""skills"": [
+    {
+      ""name"": ""渗透测试"",
+      ""category"": ""漏洞与渗透测试"",
+      ""requirement_level"": ""硬性要求"",
+     "": \""熟悉 OWASP Top 10 等常见漏洞原理与利用方式，掌握渗透测试完整流程\"","":
+      ""evidence\"": \""熟悉 OWASP Top 10 等常见漏洞原理与利用方式，掌握渗透测试完整流程\""""
+    },
+    {
+      ""name"": ""漏洞扫描"",
+      ""category"": ""安全工具与平台"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""负责资产台账与扫描策略维护，开展常态化漏洞扫描、弱口令探测、配置基线核查""
+    },
+    {
+      ""name"": ""信息收集"",
+      ""category"": ""漏洞与渗透测试"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""独立完成信息收集、漏洞验证、利用链构造与风险定级""
+    },
+    {
+      ""name"": ""漏洞验证"",
+      ""category"": ""漏洞与渗透测试"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""独立完成信息收集、漏洞验证、利用链构造与风险定级""
+    },
+    {
+      ""name"": ""利用链构造"",
+      ""category"": ""漏洞与渗透测试"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""独立完成信息收集、漏洞验证、利用链构造与风险定级""
+    },
+    {
+      ""name"": ""风险定级"",
+      ""category"": ""漏洞与渗透测试"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""独立完成信息收集、漏洞验证、利用链构造与风险定级""
+    },
+    {
+      ""name"": ""输出规范的测试报告"",
+      ""category"": ""安全运营与防护"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""输出规范的测试报告与修复建议""
+    },
+    {
+      ""name"": ""修复建议"",
+      ""category"": ""安全运营与防护"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""输出规范的测试报告与修复建议""
+    },
+    {
+      ""name"": ""跟进复测闭环"",
+      ""category"": ""安全运营与防护"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""并跟进复测闭环""
+    },
+    {
+      ""name"": ""资产台账维护"",
+      ""category"": ""安全工具与平台"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""负责资产台账与扫描策略维护""
+   ",0,0
+PNT012,软件测试工程师（信息安全方向）,渗透测试,success,第一次提取,prompt_v1,9,通过基础检查,,0,0
+PNT013,信息安全渗透测试专家,渗透测试,success,第二次重试,prompt_v2,1,通过基础检查,,0,0
+PNT014,渗透测试工程师,渗透测试,success,第一次提取,prompt_v1,8,通过基础检查,,0,0
+PNT015,海外红队渗透测试工程师,渗透测试,failed,,,0,无法检查,"模型输出JSON解析失败：Unterminated string starting at: line 61 column 19 (char 1628)；模型原始输出：{
+  ""skills"": [
+    {
+      ""name"": ""云环境渗透"",
+      ""category"": ""漏洞与渗透测试"",
+      ""requirement_level"": ""硬性要求"",
+     "": "": 2.5,  
+    
+      ""evidence"": ""五年以上红队经验，至少在如下某一技术领域之一有深入研究：云环境渗透，内网域环境渗透，代码审计，免杀，移动安全；""
+    },
+    {
+      ""name"": ""内网域环境渗透"",
+      ""category"": ""漏洞与渗透测试"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""五年以上红队经验，至少在如下某一技术领域之一有深入研究：云环境渗透，内网域环境渗透，代码审计，免杀，移动安全；""
+    },
+    {
+      ""name"": ""代码审计"",
+      ""category"": ""漏洞与渗透测试"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""五年以上红队经验，至少在如下某一技术领域之一有深入研究：云环境渗透，内网域环境渗透，代码审计，免杀，移动安全；""
+    },
+    {
+      ""name"": ""免杀"",
+      ""category"": ""漏洞与渗透测试"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""五年以上红队经验，至少在如下某一技术领域之一有深入研究：云环境渗透，内网域环境渗透，代码审计，免杀，移动安全；""
+    },
+    {
+      ""name"": ""移动安全"",
+      ""category"": ""漏洞与渗透测试"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""五年以上红队经验，至少在如下某一技术领域之一有深入研究：云环境渗透，内网域环境渗透，代码审计，免杀，移动安全；""
+    },
+    {
+      ""name"": ""web攻防"",
+      ""category"": ""漏洞与渗透测试"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""熟悉web攻防及红队打点技术，对于资产收集，web漏洞利用，防护绕过有丰富经验或独特方法；""
+    },
+    {
+      ""name"": ""红队打点技术"",
+      ""category"": ""漏洞与渗透测试"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""熟悉web攻防及红队打点技术，对于资产收集，web漏洞利用，防护绕过有丰富经验或独特方法；""
+    },
+    {
+      ""name"": ""资产收集"",
+      ""category"": ""漏洞与渗透测试"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""熟悉web攻防及红队打点技术，对于资产收集，web漏洞利用，防护绕过有丰富经验或独特方法；""
+    },
+    {
+      ""name"": ""web漏洞利用"",
+      ""category"": ""漏洞与渗透测试"",
+      ""requirement_level"":",0,0
+PNT016,渗透测试工程师（北京朝阳）,渗透测试,success,第一次提取,prompt_v1,6,通过基础检查,,0,0
+PNT017,攻防红队工程师,渗透测试,success,第一次提取,prompt_v1,7,通过基础检查,,0,0
+PNT018,网络安全工程师（劳务派遣岗）,渗透测试,success,第一次提取,prompt_v1,6,通过基础检查,,0,0
+PNT019,高级渗透测试工程师,渗透测试,success,第一次提取,prompt_v1,7,通过基础检查,,0,0
+PNT020,渗透工程师,渗透测试,success,第一次提取,prompt_v1,10,通过基础检查,,0,0
+PNT021,驻外渗透测试工程师,渗透测试,success,第一次提取,prompt_v1,2,通过基础检查,,0,0
+PNT022,信息安全技术专家,渗透测试,failed,,,0,无法检查,"模型输出JSON解析失败：Unterminated string starting at: line 14 column 7 (char 361)；模型原始输出：{
+  ""skills"": [
+    {
+      ""name"": ""渗透测试"",
+      ""category"": ""漏洞与渗透测试"",
+      ""requirement_level"": ""硬性要求"",
+     "": "":
+      ""evidence\"": \""具备较强的实战攻防能力，对 Web、主机、内网、身份、云等多个领域有深入实践，能够独立完成较复杂的渗透测试和攻击链分析；\n3、熟悉常见攻击链和攻击技术，对钓鱼、恶意软件、勒索、C2、横向移动、数据窃取等攻击过程有较深入理解；""
+    },
+    {
+      ""name"": ""攻击链分析"",
+      ""category"": ""漏洞与渗透测试"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence\"": \""具备较强的实战攻防能力，对 Web、主机、内网、身份、云等多个领域有深入实践，能够独立完成较复杂的渗透测试和攻击链分析；\n3、熟悉常见攻击链和攻击技术，对钓鱼、恶意软件、勒索、C2、横向移动、数据窃取等攻击过程有较深入理解；\n4、至少熟悉 Python、PowerShell、Shell 等一种以上脚本语言，具备安全自动化开发和数据分析能力；\n5、具备较好的漏洞分析和问题定位能力，能够从发现漏洞进一步分析漏洞产生原因、攻击路径、影响范围和修复方案；\n6、具备较好的技术文档和沟通能力，能够将复杂攻击风险转化成研发、IT团队可以实施的整改方案。优先考虑：有红队、攻防演练、重大渗透项目经验；有企业内部红队或蓝队建设经验；有大型内网、AD域、云环境攻击实践；有代码审计、SDL、软件供应链安全经验；有恶意代码分析、应急响应或数字取证经验；有 AI/LLM/Agent 安全研究或实战经验；具备 OSCP、OSEP、OSWE 等偏实战类认证可作为加分项。\""  // 这里证据部分需要更精确地引用原文中明确提到的攻击链分析相关描述，但根据JD内容，攻击链分析在第2点和第3点有提及，这里可能需要调整为更准确的证据片段（例如：能够独立完成较复杂的渗透测试和攻击链分析；熟悉常见攻击链和攻击技术...）  // 由于要求只能提取原文明确提及的技能，且需提供具体证据，此处应严格引用JD中与“攻击链分析”直接相关的句子。在JD中，“攻击链分析”被明确提到为：\""能够独立完成较复杂的渗透测试和攻击链分析；\"" 和 \""熟悉常见攻击链和攻击技术...\""  // 因此，evidence字段应为：\""具备较强的实战攻防能力，对 Web、主机、内网、身份、云等多个领域有深入实践，能够独立完成较复杂的渗透测试和攻击链分析；\n3、熟悉常见攻击链和攻击技术，对钓鱼、恶意软件、勒索、C2、横向移动、数据窃取等攻击过程有较深入理解；\n4、至少熟悉 Python、PowerShell、Shell 等一种以上脚本语言，具备安全自动化开发和数据分析能力；\n5、具备较好的漏洞分析和",0,0
+PNT023,渗透测试工程师（红队实战方向）,渗透测试,success,第一次提取,prompt_v1,9,通过基础检查,,0,0
+PNT024,漏洞研究工程师,渗透测试,success,第一次提取,prompt_v1,5,通过基础检查,,0,0
+PNT025,攻防实验室高级研究员,渗透测试,success,第一次提取,prompt_v1,5,通过基础检查,,0,0
+PNT026,二进制漏洞挖掘工程师,渗透测试,success,第一次提取,prompt_v1,0,需要人工复核,技能列表为空,0,0
+PNT027,AI自动化渗透工程师,渗透测试,failed,,,0,无法检查,"模型输出JSON解析失败：Unterminated string starting at: line 68 column 7 (char 1634)；模型原始输出：{
+  ""skills"": [
+    {
+      ""name"": ""Web渗透测试"",
+      ""category"": ""漏洞与渗透测试"",
+      ""requirement_level"": ""硬性要求"",
+     "": "": 1.0,  
+
+
+
+
+
+
+
+
+""evidence"": ""在客户正式授权范围内，针对 Web、APP、云服务器、内网、大模型、RAG 智能系统开展合规渗透测试""
+    },
+    {
+      ""name"": ""APP渗透测试"",
+      ""category"": ""漏洞与渗透测试"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""在客户正式授权范围内，针对 Web、APP、云服务器、内网、大模型、RAG 智能系统开展合规渗透测试""
+    },
+    {
+      ""name"": ""云服务器渗透测试"",
+      ""category"": ""漏洞与渗透测试"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""在客户正式授权范围内，针对 Web、APP、云服务器、内网、大模型、RAG 智能系统开展合规渗透测试""
+    },
+    {
+      ""name"": ""内网渗透测试"",
+      ""category"": ""漏洞与渗透测试"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""在客户正式授权范围内，针对 Web、APP、云服务器、内网、大模型、RAG 智能系统开展合规渗透测试""
+    },
+    {
+      ""name"": ""大模型安全测试"",
+      ""category"": ""漏洞与渗透测试"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""在客户正式授权范围内，针对 Web、APP、云服务器、内网、大模型、RAG 智能系统开展合规渗透测试""
+    },
+    {
+      ""name"": ""RAG智能系统安全测试"",
+      ""category"": ""漏洞与渗透测试"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""在客户正式授权范围内，针对 Web、APP、云服务器、内网、大模型、RAG 智能系统开展合规渗透测试""
+    },
+    {
+      ""name"": ""提示词注入攻击检测"",
+      ""category"": ""漏洞与渗透测试"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""挖掘传统应用漏洞与 AI 特有安全风险（提示词注入、模型越狱、知识库投毒、接口越权、数据泄露等）""
+    },
+    {
+      ""name"": ""模型越狱攻击检测"",
+      ""category"": ""漏洞与渗透测试"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""挖掘传统应用漏洞与 AI 特有安全风险（提示词注入、模型越狱、知识库投毒、接口越权、数据泄露等）""
+    },
+    {
+      ""name"": ""知识库投毒攻击检测"",
+      ""category"": ""漏洞与渗透测试"",
+      ""requirem",0,0
+PNT028,渗透测试工程师,渗透测试,success,第一次提取,prompt_v1,11,通过基础检查,,0,0
+PNT029,渗透测试工程师,渗透测试,success,第一次提取,prompt_v1,5,通过基础检查,,0,0
+PNT030,渗透测试工程师,渗透测试,success,第一次提取,prompt_v1,9,通过基础检查,,0,0
+PNT031,高级渗透测试工程师（驻场客户方）,渗透测试,failed,,,0,无法检查,"模型输出JSON解析失败：Unterminated string starting at: line 44 column 7 (char 1557)；模型原始输出：{
+  ""skills"": [
+    {
+      ""name"": ""Web渗透测试"",
+      ""category"": ""漏洞与渗透测试"",
+      ""requirement_level"": ""硬性要求"",
+     "": "":
+      ""evidence\"": \""主导 Web、APP、小程序及业务接口的授权渗透测试与漏洞扫描攻坚，独立完成信息收集、深度漏洞挖掘到后渗透全流程测试。""
+    },
+    {
+      ""name"": ""APP渗透测试"",
+      ""category"": ""漏洞与渗透测试"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence\"": \""主导 Web、APP、小程序及业务接口的授权渗透测试与漏洞扫描攻坚，独立完成信息收集、深度漏洞挖掘到后渗透全流程测试。\""  // 这里可能需要调整证据引用，但根据原文描述，APP是明确提到的技能点之一，所以保留为硬性要求（因为职责中提到了主导这些测试）"":
+    {
+      ""name"": ""小程序渗透测试"",
+      ""category"": ""漏洞与渗透测试"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence\"": \""主导 Web、APP、小程序及业务接口的授权渗透测试与漏洞扫描攻坚，独立完成信息收集、深度漏洞挖掘到后渗透全流程测试。\""  // 同上，小程序也是职责中明确提到的部分"":
+    {
+      ""name"": ""业务接口渗透测试"",
+      ""category"": ""漏洞与渗透测试"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence\"": \""主导 Web、APP、小程序及业务接口的授权渗透测试与漏洞扫描攻坚，独立完成信息收集、深度漏洞挖掘到后渗透全流程测试。\""  // 业务接口也是职责中明确提到的部分"":
+    {
+      ""name"": ""信息收集"",
+      ""category"": ""漏洞与渗透测试"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence\"": \""主导 Web、APP、小程序及业务接口的授权渗透测试与漏洞扫描攻坚，独立完成信息收集、深度漏洞挖掘到后渗透全流程测试。\""  // 信息收集是职责中明确提到的部分"":
+    {
+      ""name"": ""深度漏洞挖掘"",
+      ""category"": ""漏洞与渗透测试"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence\"": \""主导 Web、APP、小程序及业务接口的授权渗透测试与漏洞扫描攻坚，独立完成信息收集、深度漏洞挖掘到后渗透全流程测试。\""  // 深度漏洞挖掘是职责中明确提到的部分"":
+    {
+      ""name"": ""后渗透"",
+      ""category"": ""漏洞与渗透测试"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence\"": \""主导 Web、APP、小程序及业务接口的授权渗透测试与漏洞扫描攻坚，独立完成信息收集、深度漏洞挖掘到后渗透全流程测试。\""  // 后渗透是职责中明确提到的部分"":
+    {
+      ""name"": ""制定渗透测试方案"",
+      ""catego",0,0
+PNT032,渗透测试工程师,渗透测试,success,第一次提取,prompt_v1,0,需要人工复核,技能列表为空,0,0
+PNT033,渗透测试工程师-上海,渗透测试,success,第一次提取,prompt_v1,9,通过基础检查,,0,0
+PNT034,驻场渗透工程师-西宁(J14259),渗透测试,success,第一次提取,prompt_v1,9,通过基础检查,,0,0
+PNT035,AI安全研究-北京/杭州,渗透测试,success,第一次提取,prompt_v1,5,通过基础检查,,0,0
+PNT036,网络安全研究员,渗透测试,success,第一次提取,prompt_v1,5,通过基础检查,,0,0
+PNT037,LLM安全智能体研究员(实习),渗透测试,failed,,,0,无法检查,"模型输出JSON解析失败：Unterminated string starting at: line 61 column 19 (char 1642)；模型原始输出：{
+  ""skills"": [
+    {
+      ""name"": ""大模型自动化漏洞发现"",
+      ""category"": ""漏洞与渗透测试"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""研究并落地基于大模型的自动化漏洞发现、代码审计、黑盒测试、Fuzzing 与漏洞利用链构建系统。""
+    },
+    {
+      ""name"": ""代码审计"",
+      ""category"": ""漏洞与渗透测试"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""研究并落地基于大模型的自动化漏洞发现、代码审计、黑盒测试、Fuzzing 与漏洞利用链构建系统。""
+    },
+    {
+      ""name"": ""黑盒测试"",
+      ""category"": ""漏洞与渗透测试"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""研究并落地基于大模型的自动化漏洞发现、代码审计、黑盒测试、Fuzzing 与漏洞利用链构建系统。""
+    },
+    {
+      ""name"": ""Fuzzing"",
+      ""category"": ""漏洞与渗透测试"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""研究并落地基于大模型的自动化漏洞发现、代码审计、黑盒测试、Fuzzing 与漏洞利用链构建系统。""
+    },
+    {
+      ""name"": ""漏洞利用链构建"",
+      ""category"": ""漏洞与渗透测试"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""研究并落地基于大模型的自动化漏洞发现、代码审计、黑盒测试、Fuzzing 与漏洞利用链构建系统。""
+    },
+    {
+      ""name"": ""安全Agent架构设计"",
+      ""category"": ""通用安全能力"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""设计安全 Agent 架构，负责任务规划编排、记忆机制、工具调用、反馈循环等核心能力建设。""
+    },
+    {
+      ""name"": ""任务规划编排"",
+      ""category"": ""通用安全能力"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""设计安全 Agent 架构，负责任务规划编排、记忆机制、工具调用、反馈循环等核心能力建设。""
+    },
+    {
+      ""name"": ""记忆机制"",
+      ""category"": ""通用安全能力"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""设计安全 Agent 架构，负责任务规划编排、记忆机制、工具调用、反馈循环等核心能力建设。""
+    },
+    {
+      ""name"": ""工具调用"",
+      ""category"": ""通用安全能力"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""设计安全 Agent 架构，负责任务规划编",0,0
+PNT038,高级网络安全研究员（安元实验室-北京）,渗透测试,success,第一次提取,prompt_v1,2,通过基础检查,,0,0
+PNT039,中级安全测试工程师（渗透测试+代码审计）,渗透测试,success,第二次重试,prompt_v2,1,通过基础检查,,0,0
+PNT040,代码审计工程师（驻场）,渗透测试,success,第一次提取,prompt_v1,8,通过基础检查,,0,0
+PNT041,源代码安全审计工程师,渗透测试,failed,,,0,无法检查,"模型输出JSON解析失败：Unterminated string starting at: line 13 column 7 (char 261)；模型原始输出：{
+  ""skills"": [
+    {
+      ""name"": ""代码审计工具使用"",
+      ""category"": ""安全工具与平台"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""使用代码审计工具完成项目的源代码审计工作""
+    },
+    {
+      ""name"": ""Web漏洞审核"",
+      ""category"": ""漏洞与渗透测试"",
+      ""requirement_level"": ""硬性要求"",
+      ""e: 1. 使用代码审计工具完成项目的源代码审计工作，对发现的漏洞进行审核，例如常见 Web 漏洞：注入漏洞、跨站脚本漏洞、上传漏洞、跨站请求伪造漏洞等。2. 配合完成源代码审计相关的工作，如安全编码规范制定、源代码审计指南编写、安全开发代码参考及源代码审计技能培训等。3. 跟踪开发人员的开发进程，协助进行源代码漏洞分析和协助修复。4. 在出现网络攻击或安全事件时，提供紧急响应服务，帮助用户恢复系统及调查取证；对互联网领域的重大安全事件、最新安全威胁进行跟踪、分析、研究。5. 负责病毒样本处理、恶意代码逆向分析，与分析报告的编写。任职要求：1、精通 Web 攻击、渗透技术，精通 asp/asp.net/php/java 代码防护。2、熟悉各种攻防技术以及安全漏洞原理，有过独立分析或挖掘漏洞的经验。3、熟悉主流网络安全产品，掌握市场主流安全技术，如防火墙、防病毒。4、熟练掌握 SQL 注入、文件上传、XSS、CSRF、URL 跳转、钓鱼、社工等常见的漏洞攻击及修复。5、熟悉病毒、木马、僵尸等恶意软件基本行为和常用技术，如隐藏技术、感染技术、注入技术。6、有创新精神，有学习心态，有较强的语言表达和演讲能力，能够把技术原理通过培训的方式清楚地展示。要求：1. 只能提取原文明确提及的技能，不得推测。2. 技能名称简洁、规范，避免整句复制。3. 每项技能必须提供原文证据。4. 同一技能只保留一次。5. 学历、年龄、工作年限、沟通能力不属于专业技术技能。6. requirement_level只能是：硬性要求、优先要求、未明确。7. 不要因为技能比较宽泛就直接遗漏，例如网络安全基础知识、安全管理和风险评估等明确出现的专业能力也可以提取。8. 没有技能时才返回空数组。技能类别从以下范围选择：网络基础与协议操作系统与脚本编程与开发安全标准与合规安全工具与平台漏洞与渗透测试安全运营与防护云与容器安全数据库与数据安全通用安全能力其他严格返回JSON，不要输出其他文字。格式：{\""skills\"": [{\""name\"": \""技能名称\"", \""category\"": \""技能类别\"", \""requirement_level\"": \""硬性要求\"", \""evidence\"": \""原文证据\""}], \""education\"": \""\"", \""experience\"": \""\"", \""certificates\"": [], \""responsibilities_summary\"": \""\"", \""main_technical_directions\"": []}。注意：1. 从招聘JD中提取明确出现的专业技能，不能推测。2. 技能",0,0
+PNT042,AI安全管培生,渗透测试,success,第一次提取,prompt_v1,4,通过基础检查,,0,0
+PNT043,AI+漏洞安全研究员,渗透测试,success,第一次提取,prompt_v1,5,通过基础检查,,0,0
+SOC001,安全运营工程师,SOC安全运营,success,第一次提取,prompt_v1,10,通过基础检查,,0,0
+SOC002,安全运营高级工程师（智能运营方向）,SOC安全运营,success,第二次重试,prompt_v2,1,通过基础检查,,0,0
+SOC003,安全运营工程师,SOC安全运营,success,第一次提取,prompt_v1,9,通过基础检查,,0,0
+SOC004,信息安全工程师（运营）,SOC安全运营,failed,,,0,无法检查,"模型输出JSON解析失败：Unterminated string starting at: line 61 column 19 (char 1731)；模型原始输出：{
+  ""skills"": [
+    {
+      ""name"": ""安全监控与分析"",
+      ""category"": ""安全运营与防护"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""负责7x24小时安全监控，实时分析来自SIEM、IDS/IPS、EDR、防火墙等各类安全设备的告警，对安全事件进行深入调查、分类、溯源和分析，判断其影响范围与严重级别。""
+    },
+    {
+      ""name"": ""事件响应与处置"",
+      ""category"": ""安全运营与防护"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""作为一线响应人员，对确认的安全事件（如恶意软件、网络攻击、数据泄露等）进行快速遏制和处置，遵循并优化事件响应流程，编写详细的事件分析报告。""
+    },
+    {
+      ""name"": ""SIEM运维与规则调优"",
+      ""category"": ""安全工具与平台"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""负责或参与SIEM、SOAR、漏洞扫描平台等安全系统的日常运维、规则调优和场景开发；""
+    },
+    {
+      ""name"": ""SOAR剧本编写"",
+      ""category"": ""安全工具与平台"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""通过编写检测规则（如YARA、Sigma）或SOAR剧本，提升自动化响应能力。""
+    },
+    {
+      ""name"": ""威胁情报应用"",
+      ""category"": ""安全运营与防护"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""关注最新的安全威胁和漏洞动态，将外部威胁情报与内部监控场景结合，提升主动防御能力；对紧急漏洞（如0-day）进行快速分析和应急响应。""
+    },
+    {
+      ""name"": ""网络协议栈知识"",
+      ""category"": ""网络基础与协议"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""具备扎实的网络基础知识，熟练TCP/IP协议栈，能够熟练使用Wireshark等工具进行数据包分析。""
+    },
+    {
+      ""name"": ""Wireshark使用能力"",
+      ""category"": ""安全工具与平台"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""具备扎实的网络基础知识，熟练TCP/IP协议栈，能够熟练使用Wireshark等工具进行数据包分析。""
+    },
+    {
+      ""name"": ""漏洞扫描平台运维"",
+      ""category"": ""安全工具与平台"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""负责或参与SIEM、SOAR、漏洞扫描平台等安全系统的日常运维、规则调优和场景开发；""
+    },
+    {
+      ""name"": ""YARA规则编写"",
+      ""category",0,0
+SOC005,网络安全运营工程师,SOC安全运营,failed,,,0,无法检查,"模型输出JSON解析失败：Unterminated string starting at: line 72 column 7 (char 1894)；模型原始输出：{
+  ""skills"": [
+    {
+      ""name"": ""TCP/IP协议栈精通"",
+      ""category"": ""网络基础与协议"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""精通TCP/IP完整协议栈""
+    },
+    {
+      ""name"": ""Wireshark流量分析工具使用"",
+      ""category"": ""安全工具与平台"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""可熟练运用Wireshark等流量分析工具解析HTTP/HTTPS、DNS、SMB、RDP等协议流量""
+    },
+    {
+      ""name"": ""Windows系统日志排查能力"",
+      ""category"": ""操作系统与脚本"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""熟练排查Windows、Linux操作系统安全日志""
+    },
+    {
+      ""name"": ""Linux系统日志排查能力"",
+      ""category"": ""操作系统与脚本"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""熟练排查Windows、Linux操作系统安全日志""
+    },
+    {
+      ""name"": ""异常进程排查能力"",
+      ""category"": ""操作系统与脚本"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""熟练排查Windows、Linux操作系统安全日志、异常进程""
+    },
+    {
+      ""name"": ""注册表项排查能力"",
+      ""category"": ""操作系统与脚本"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""熟练排查Windows、Linux操作系统安全日志、异常进程、注册表项""
+    },
+    {
+      ""name"": ""计划任务排查能力"",
+      ""category"": ""操作系统与脚本"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""熟练排查Windows、Linux操作系统安全日录、异常进程、注册表项、计划任务""
+    },
+    {
+      ""name"": ""恶意启动项排查能力"",
+      ""category"": ""操作系统与脚本"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""熟练排查Windows、Linux操作系统安全日志、异常进程、注册表项、计划任务、恶意启动项""
+    },
+    {
+      ""name"": ""Nginx中间件安全加固配置"",
+      ""category"": ""漏洞与渗透测试"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""熟悉Nginx、Tomcat、IIS中间件，MySQL、Redis等数据库基础安全加固配置""
+    },
+    {
+      ""name"": ""Tomcat中",0,0
+SOC006,安全分析专家（北京）,SOC安全运营,success,第一次提取,prompt_v1,0,需要人工复核,技能列表为空,0,0
+SOC007,安全运营分析岗,SOC安全运营,success,第一次提取,prompt_v1,7,通过基础检查,,0,0
+SOC008,安全分析师,SOC安全运营,success,第一次提取,prompt_v1,5,通过基础检查,,0,0
+SOC009,安全运营分析师,SOC安全运营,success,第一次提取,prompt_v1,2,通过基础检查,,0,0
+SOC010,安全分析师,SOC安全运营,success,第二次重试,prompt_v2,1,需要人工复核,1项技能缺少原文证据,1,0
+SOC011,分析研判工程师（深圳）,SOC安全运营,failed,,,0,无法检查,"模型输出JSON解析失败：Unterminated string starting at: line 73 column 19 (char 1815)；模型原始输出：{
+  ""skills"": [
+    {
+      ""name"": ""OWASP Top 10"",
+      ""category"": ""安全标准与合规"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""熟悉OWASP Top 1: 熟悉OWASP Top 10及常见攻击手法""
+    },
+    {
+      ""name"": ""攻击链分析"",
+      ""category"": ""安全运营与防护"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""具备攻击链分析和真实威胁研判能力""
+    },
+    {
+      ""name"": ""威胁建模"",
+      ""category"": ""安全运营与防护"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""负责各类安全系统规则优化、关联分析及威胁建模""
+    },
+    {
+      ""name"": ""SIEM规则调优"",
+      ""category"": ""安全工具与平台"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""熟悉SIEM、态势感知、NTA、EDR、WAF等安全系统原理及规则调优""
+    },
+    {
+      ""name"": ""态势感知"",
+      ""category"": ""安全工具与平台"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""熟悉SIEM、态势感知、NTA、EDR、WAF等安全系统原理及规则调优""
+    },
+    {
+      ""name"": ""NTA规则调优"",
+      ""category"": ""安全工具与平台"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""熟悉SIEM、态势感知、NTA、EDR、WAF等安全系统原理及规则调优""
+    },
+    {
+      ""name"": ""EDR规则调优"",
+      ""category"": ""安全工具与平台"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""熟悉SIEM、态势感知、NTA、EDR、WAF等安全系统原理及规则调优""
+    },
+    {
+      ""name"": ""WAF规则调优"",
+      ""category"": ""安全工具与平台"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""熟悉SIEM、态势感知、NTA、EDR、WAF等安全系统原理及规则调优""
+    },
+    {
+      ""name"": ""Windows日志分析"",
+      ""category"": ""操作系统与脚本"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""熟悉Windows/Linux日志分析及常见攻击痕迹排查""
+    },
+    {
+      ""name"": ""Linux日志分析"",
+      ""category"": ""操作系统与脚本"",
+      ""requirement_level"": ""硬性要求"",
+ ",0,0
+SOC012,安全运营分析工程师,SOC安全运营,failed,,,0,无法检查,"模型输出JSON解析失败：Unterminated string starting at: line 26 column 19 (char 1538)；模型原始输出：{
+  ""skills"": [
+    {
+      ""name"": ""网络安全技术能力"",
+      ""category"": ""安全运营与防护"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""具备网络安全技术能力，了解网络安全核查手段""
+    },
+    {
+      ""name"": ""防火墙知识"",
+      ""category"": ""安全工具与平台"",
+     "": "":
+      ""requirement_level\"": \""硬性要求\"""",
+      ""evidence"": ""熟悉相关网络安全产品知识，如防火墙、入侵检测系统、WEB应用防火墙、流量安全分析等""
+    },
+    {
+      ""name"": ""入侵检测系统知识"",
+      ""category"": ""安全工具与平台"",
+      ""requirement: \""硬性要求\"" 1. 大学本科及以上学历，计算机相关专业，年龄在35周岁含以下。2. 具备网络安全技术能力，了解网络安全核查手段；熟悉相关网络安全产品知识，如防火墙、入侵检测系统、WEB应用防火墙、流量安全分析等。3. 了解常见的网络安全攻击方式，具备一定的日志和流量分析能力，对APT攻击、WEB安全、应急响应有实战经验。4. 有大数据处理经验者优先，包括但不限于ElasticSearch、Hadoop、Spark以及了解机器学习聚类、分类、降维等常用算法。5. 具有CISSP、CISP、CISA等业界专业安全认证或其他安全厂商网络安全技术认证者优先考虑。6. 主动关注时下新兴安全威胁与安全技术，具备良好的学习能力；具备良好的团队沟通、协作能力和职业道德。7. 具有2年及以上安全运营、分析相关工作经验。要求：1. 只能提取原文明确提及的技能，不得推测。2. 技能名称简洁、规范，避免整句复制。3. 每项技能必须提供原文证据。4. 同一技能只保留一次。5. 学历、年龄、工作年限、沟通能力不属于专业技术技能。6. requirement_level只能是：硬性要求、优先要求、未明确。7. 不要因为技能比较宽泛就直接遗漏，例如网络安全基础知识、安全管理、风险评估等明确出现的专业能力也可以提取。8. 没有技能时才返回空数组。技能类别从以下范围选择：网络基础与协议操作系统与脚本编程与开发安全标准与合规安全工具与平台漏洞与渗透测试安全运营与防护云与容器安全数据库与数据安全通用安全能力其他严格返回JSON，不要输出其他文字。格式：{ \""skills\"": [ { \""name\"": \""技能名称\"", \""category\"": \""技能类别\"", \""requirement_level\"": \""硬性要求\"", \""evidence\"": \""原文证据\"" } ], \""education\"": \""\"", \""experience\"": \""\"", \""certificates\"": [], \""responsibilities_summary\"": \""\"", \""main_technical_directions\"": [] }"":"""",
+      ""evidence"": ""熟悉相关网络安全产品知识，如防火墙、入侵检测系统、WEB应用防火墙、流量安全分析等""
+    },
+    {
+      ""name"": ""WEB应用防火墙知识"",
+      ""category"": ""安全工具与平台"",
+      ""requirem",0,0
+SOC013,安全运营工程师,SOC安全运营,failed,,,0,无法检查,"模型输出JSON解析失败：Expecting property name enclosed in double quotes: line 52 column 6 (char 1615)；模型原始输出：{
+  ""skills"": [
+    {
+      ""name"": ""机器学习算法"",
+      ""category"": ""通用安全能力"",
+      ""requirement_level"": ""硬性要求"",
+     "": 熟悉机器学习/深度学习常用算法，或具备大模型（LLM）应用、数据挖掘、异常检测建模等相关经验，能将算法能力应用于安全场景。"":"""",
+      ""evidence"": ""2. 具备AI/算法能力：熟悉机器学习/深度学习常用算法，或具备大模型（LLM）应用、数据挖掘、异常检测建模等相关经验，能将算法能力应用于安全场景。""
+    },
+    {
+      ""name"": ""深度学习"",
+      ""category"": ""通用安全能力"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""2. 具备AI/算法能力：熟悉机器学习/深度学习常用算法，或具备大模型（LLM）应用、数据挖掘、异常检测建模等相关经验，能将算法能力应用于安全场景。""
+    },
+    {
+      ""name"": ""大模型（LLM）应用"",
+      ""category"": ""通用安全能力"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""2. 具备AI/算法能力：熟悉机器学习/深度学习常用算法，或具备大模型（LLM）应用、数据挖掘、异常检测建模等相关经验，能将算法能力应用于安全场景。""
+    },
+    {
+      ""name"": ""数据挖掘"",
+      ""category"": ""通用安全能力"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""2. 具备AI/算法能力：熟悉机器学习/深度学习常用算法，或具备大模型（LLM）应用、数据挖掘、异常检测建模等相关经验，能将算法能力应用于安全场景。""
+    },
+    {
+      ""name"": ""异常检测建模"",
+      ""category"": ""通用安全能力"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""2. 具备AI/算法能力：熟悉机器学习/深度学习常用算法，或具备大模型（LLM）应用、数据挖掘、异常检测建模等相关经验，能将算法能力应用于安全场景。""
+    },
+    {
+      ""name"": ""Python"",
+      ""category"": ""编程与开发"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""5. 熟练Python/Go等至少一种开发语言，熟悉业界开源LLMs，具备AI Agent或Agentic AI开发能力。""
+    },
+    {
+      ""name"": ""Go"",
+      ""category"": ""编程与开发"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""5. 熟练Python/Go等至少一种开发语言，熟悉业界开源LLMs，具备AI Agent或Agentic AI开发能力。""
+    },
+    {
+      ""name"": ""AI Agent开发"",
+      ""category"": ""通用安全能力"",
+      ""require",0,0
+SOC014,终端安全运营工程师,SOC安全运营,success,第一次提取,prompt_v1,7,通过基础检查,,0,0
+SOC015,Cyber蓝队实习生,SOC安全运营,success,第二次重试,prompt_v2,1,需要人工复核,1项技能缺少原文证据,1,0
+SOC016,安全自动化 & AI安全专家（ITS）,SOC安全运营,failed,,,0,无法检查,"模型输出JSON解析失败：Unterminated string starting at: line 56 column 19 (char 1660)；模型原始输出：{
+  ""skills"": [
+    {
+      ""name"": ""安全监控"",
+      ""category"": ""安全运营与防护"",
+      ""requirement_level"": ""硬性要求"",
+     "": 1. 作为安全运营中心（SOC）团队成员，交付安全监控、事件调查、响应与报告、威胁情报及漏洞管理、其他安全分析等专业网络安全服务。"":"""",
+      ""evidence"": ""1. 作为安全运营中心（SOC）团队成员，交付安全监控、事件调查、响应与报告、威胁情报及漏洞管理、其他安全分析等专业网络安全服务。""
+    },
+    {
+      ""name"": ""事件调查"",
+      ""category"": ""安全运营与防护"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""1. 作为安全运营中心（SOC）团队成员，交付安全监控、事件调查、响应与报告、威胁情报及漏洞管理、其他安全分析等专业网络安全服务。""
+    },
+    {
+      ""name"": ""事件响应"",
+      ""category"": ""安全运营与防护"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""1. 作为安全运营中心（SOC）团队成员，交付安全监控、事件调查、响应与报告、威胁情报及漏洞管理、其他安全分析等专业网络安全服务。""
+    },
+    {
+      ""name"": ""安全报告"",
+      ""category"": ""安全运营与防护"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""1. 作为安全运营中心（SOC）团队成员，交付安全监控、事件调查、响应与报告、威胁情报及漏洞管理、其他安全分析等专业网络安全服务。""
+    },
+    {
+      ""name"": ""威胁情报"",
+      ""category"": ""安全运营与防护"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""1. 作为安全运营中心（SOC）团队成员，交付安全监控、事件调查、响应与报告、威胁情报及漏洞管理、其他安全分析等专业网络安全服务。""
+    },
+    {
+      ""name"": ""漏洞管理"",
+      ""category"": ""安全运营与防护"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""1. 作为安全运营中心（SOC）团队成员，交付安全监控、事件调查、响应与报告、威胁情报及漏洞管理、其他安全分析等专业网络安全服务。""
+    },
+    {
+      ""name"": ""AI应用安全评估"",
+      ""category"": ""安全工具与平台"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""2. 对AI及生成式AI应用、智能体、集成接口及相关基础设施开展安全评估。""
+    },
+    {
+      ""name"": ""提示词注入风险识别"",
+      ""category"": ""安全运营与防护"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""3. 识别并评估提示词注入、敏感数据",0,0
+SOC017,内部风险运营工程师,SOC安全运营,success,第一次提取,prompt_v1,6,通过基础检查,,0,0
+SOC018,安全运营工程师（MJ000201）,SOC安全运营,failed,,,0,无法检查,"模型输出JSON解析失败：Unterminated string starting at: line 61 column 7 (char 1639)；模型原始输出：{
+  ""skills"": [
+    {
+      ""name"": ""攻击数据流量分析"",
+      ""category"": ""安全运营与防护"",
+      ""requirement_level"": ""硬性要求"",
+     "": 岗位职责：1. 攻击数据流量的分析、失陷主机与横向移动行为发现。"":"""",
+      ""evidence"": ""岗位职责：1. 攻击数据流量的分析、失陷主机与横向移动行为发现。""
+    },
+    {
+      ""name"": ""Web攻击分析"",
+      ""category"": ""安全运营与防护"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""岗位职责：2. 深入分析Web攻击、漏洞利用等告警，研判攻击意图、验证攻击有效性，并识别误报模式。""
+    },
+    {
+      ""name"": ""漏洞利用分析"",
+      ""category"": ""安全运营与防护"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""岗位职责：2. 深入分析Web攻击、漏洞利用等告警，研判攻击意图、验证攻击有效性，并识别误报模式。""
+    },
+    {
+      ""name"": ""攻击意图研判"",
+      ""category"": ""安全运营与防护"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""岗位职责：2. 深入分析Web攻击、漏洞利用等告警，研判攻击意图、验证攻击有效性，并识别误报模式。""
+    },
+    {
+      ""name"": ""攻击有效性验证"",
+      ""category"": ""安全运营与防护"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""岗位职责：2. 深入分析Web攻击、漏洞利用等告警，研判攻击意图、验证攻击有效性，并识别误报模式。""
+    },
+    {
+      ""name"": ""误报模式识别"",
+      ""category"": ""安全运营与防护"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""岗位职责：2. 深入分析Web攻击、漏洞利用等告警，研判攻击意图、验证攻击有效性，并识别误报模式。""
+    },
+    {
+      ""name"": ""多源数据关联分析"",
+      ""category"": ""安全运营与防护"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""岗位职责：3. 综合利用多源数据，进行安全事件关联分析、攻击链还原和全局安全态势评估。""
+    },
+    {
+      ""name"": ""攻击链还原"",
+      ""category"": ""安全运营与防护"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""岗位职责：3. 综合利用多源数据，进行安全事件关联分析、攻击链还原和全局安全态势评估。""
+    },
+    {
+      ""name"": ""全局安全态势评估"",
+      ""category"": ""安全运营与防护"",
+      ""requirement_level"": ""硬性要求""",0,0
+SOC019,安全运营,SOC安全运营,success,第一次提取,prompt_v1,0,需要人工复核,技能列表为空,0,0
+SOC020,网络安全运营工程师,SOC安全运营,success,第一次提取,prompt_v1,8,通过基础检查,,0,0
+SOC021,安全运营工程师,SOC安全运营,success,第一次提取,prompt_v1,7,通过基础检查,,0,0
+SOC022,安全应急响应工程师,SOC安全运营,success,第一次提取,prompt_v1,4,通过基础检查,,0,0
+SOC023,数据泄露情报分析师,SOC安全运营,success,第一次提取,prompt_v1,7,通过基础检查,,0,0
+SOC024,网络安全岗（终端安全方向）,SOC安全运营,success,第一次提取,prompt_v1,10,通过基础检查,,0,0
+SOC025,应急响应工程师,SOC安全运营,success,第一次提取,prompt_v1,0,需要人工复核,技能列表为空,0,0
+SOC026,网络安全监测与应急响应工程师,SOC安全运营,success,第一次提取,prompt_v1,9,通过基础检查,,0,0
+SOC027,安全运营工程师,SOC安全运营,success,第一次提取,prompt_v1,6,通过基础检查,,0,0
+SOC028,安全运营工程师,SOC安全运营,success,第一次提取,prompt_v1,4,通过基础检查,,0,0
+SOC029,网络信息安全态势分析,SOC安全运营,success,第一次提取,prompt_v1,7,通过基础检查,,0,0
+SOC030,应急响应工程师,SOC安全运营,success,第一次提取,prompt_v1,7,通过基础检查,,0,0
+SOC031,春招攻防工程师（应急方向）,SOC安全运营,success,第一次提取,prompt_v1,5,通过基础检查,,0,0
+SOC032,高级网络安全工程师（安全运营）,SOC安全运营,success,第二次重试,prompt_v2,3,需要人工复核,1项技能缺少原文证据,1,0
+SOC033,高级网络信息安全工程师,SOC安全运营,success,第二次重试,prompt_v2,2,通过基础检查,,0,0
+SOC034,信息安全工程师（初级）,SOC安全运营,success,第一次提取,prompt_v1,3,通过基础检查,,0,0
+SOC035,信息安全运营工程师,SOC安全运营,success,第一次提取,prompt_v1,12,通过基础检查,,0,0
+SOC036,安全运营岗（J11643）,SOC安全运营,success,第一次提取,prompt_v1,2,通过基础检查,,0,0
+SOC037,安全运营工程师,SOC安全运营,success,第一次提取,prompt_v1,7,通过基础检查,,0,0
+SOC038,安全应急响应工程师,SOC安全运营,success,第一次提取,prompt_v1,4,通过基础检查,,0,0
+SOC039,安全运营工程师,SOC安全运营,success,第一次提取,prompt_v1,7,通过基础检查,,0,0
+SOC040,安全运营工程师（数据泄露方向）,SOC安全运营,success,第一次提取,prompt_v1,8,需要人工复核,1项证据未能在原文中匹配,0,1
+SOC041,安全漏洞运营工程师（CSIG全资子公司）,SOC安全运营,success,第一次提取,prompt_v1,4,通过基础检查,,0,0
+SOC042,安全运营工程师,SOC安全运营,success,第一次提取,prompt_v1,7,通过基础检查,,0,0
+CLD001,云安全工程师,云安全,failed,,,0,无法检查,"模型输出JSON解析失败：Unterminated string starting at: line 76 column 15 (char 1878)；模型原始输出：{
+  ""skills"": [
+    {
+      ""name"": ""阿里云安全架构"",
+      ""category"": ""云与容器安全"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""精通阿里云、腾讯云至少一个云平台的安全架构与产品体系""
+    },
+    {
+      ""name"": ""腾讯金融云安全架构"",
+      ""category"": ""云与容器安全"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""精通阿里云、腾讯云至少一个云平台的安全架构与产品体系""
+    },
+    {
+      ""name"": ""Kubernetes"",
+      ""category"": ""云与容器安全"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""熟悉云原生技术栈 Kubernetes、Docker、Serverless 等""
+    },
+    {
+      ""name"": ""Docker"",
+      ""category"": ""云与容器安全"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""熟悉云原生技术栈 Kubernetes、Docker、Serverless 等""
+    },
+    {
+      ""name"": ""Serverless"",
+      ""category"": ""云与容器安全"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""熟悉云原生技术栈 Kubernetes、Docker、Serverless 等""
+    },
+    {
+      ""name"": ""身份与访问管理"",
+      ""category"": ""通用安全能力"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""深入理解身份与访问管理、网络安全、数据安全、安全审计、密钥管理等云安全核心领域""
+    },
+    {
+      ""name"": ""网络安全"",
+      ""category"": ""网络基础与协议"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""精通网络安全：网络架构设计、VPC规划、安全组策略、网络隔离等""
+    },
+    {
+      ""name"": ""VPC规划"",
+      ""category"": ""网络基础与协议"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""精通网络安全：网络架构设计、VPC规划、安全组策略、网络隔离等""
+    },
+    {
+      ""name"": ""安全组策略"",
+      ""category"": ""网络基础与协议"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""精通网络安全：网络架构设计、VPC规划、安全组策略、网络隔离等""
+    },
+    {
+      ""name"": ""网络隔离"",
+      ""category"": ""网络基础与协议"",
+      ""requirement_level""",0,0
+CLD002,数字企业事业部云安全工程师(J14505),云安全,success,第二次重试,prompt_v2,1,通过基础检查,,0,0
+CLD003,云安全架构师（运维工程师）,云安全,success,第一次提取,prompt_v1,9,通过基础检查,,0,0
+CLD004,腾讯云—安全策略工程师（反入侵方向）,云安全,success,第二次重试,prompt_v2,3,需要人工复核,1项技能缺少原文证据,1,0
+CLD005,云架构&安全工程师,云安全,success,第一次提取,prompt_v1,7,通过基础检查,,0,0
+CLD006,云安全工程师-安全与风控,云安全,success,第一次提取,prompt_v1,6,通过基础检查,,0,0
+CLD007,高级安全工程师（威胁检测与响应方向）,云安全,success,第一次提取,prompt_v1,7,通过基础检查,,0,0
+CLD008,AI与云安全工程师,云安全,success,第一次提取,prompt_v1,10,通过基础检查,,0,0
+CLD009,云安全架构师,云安全,success,第一次提取,prompt_v1,4,通过基础检查,,0,0
+CLD010,安全架构师-Cloud AWS,云安全,success,第一次提取,prompt_v1,0,需要人工复核,技能列表为空,0,0
+CLD011,网络安全架构师,云安全,success,第一次提取,prompt_v1,9,通过基础检查,,0,0
+CLD012,网络安全架构师,云安全,success,第一次提取,prompt_v1,3,通过基础检查,,0,0
+CLD013,云安全架构师(J10036),云安全,failed,,,0,无法检查,"模型输出JSON解析失败：Expecting property name enclosed in double quotes: line 71 column 22 (char 1779)；模型原始输出：{
+  ""skills"": [
+    {
+      ""name"": ""安全平台架构设计"",
+      ""category"": ""云与容器安全"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""精通安全平台架构设计和开发""
+    },
+    {
+      ""name"": ""网络安全攻防技术及应用"",
+      ""category"": ""网络基础与协议"",
+      ""requirement_level"": ""硬性要求"",
+      ""e: 2. 熟悉各类网络安全攻防技术及应用、常见 Web 攻击方法、渗透技术和防御技术及相应解决方案。"":"""",
+      ""evidence"": ""熟悉各类网络安全攻防技术及应用""
+    },
+    {
+      ""name"": ""Web攻击防护"",
+      ""category"": ""安全运营与防护"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""熟悉常见 Web 攻击方法、渗透技术和防御技术及相应解决方案。""
+    },
+    {
+      ""name"": ""渗透测试"",
+      ""category"": ""漏洞与渗透测试"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""熟悉各类网络安全攻防技术及应用、常见 Web 攻击方法、渗透技术和防御技术及相应解决方案。""
+    },
+    {
+      ""name"": ""安全加固"",
+      ""category"": ""安全运营与防护"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""熟悉各类网络安全攻防技术及应用、常见 Web 攻击方法、渗透技术和防御技术及相应解决方案。""
+    },
+    {
+      ""name"": ""数据分级"",
+      ""category"": ""数据库与数据安全"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""熟悉数据分级、数据加密、数据脱敏、数据水印等数据安全防护手段。""
+    },
+    {
+      ""name"": ""数据加密"",
+      ""category"": ""数据库与数据安全"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""熟悉数据分级、数据加密、数据脱敏、数据水印等数据安全防护手段。""
+    },
+    {
+      ""name"": ""数据脱敏"",
+      ""category"": ""数据库与数据安全"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""熟悉数据分级、数据加密、数据脱敏、数据水印等数据安全防护手段。""
+    },
+    {
+      ""name"": ""数据水印"",
+      ""category"": ""数据库与数据安全"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""熟悉数据分级、数据加密、数据脱敏、数据水印等数据安全防护手段。""
+    },
+    {
+      ""name"": ""等级保护"",
+      ""category"": ""安全标",0,0
+CLD014,容器安全开发工程师,云安全,success,第一次提取,prompt_v1,4,通过基础检查,,0,0
+CLD015,高级信息安全工程师（DevSecOps & 交付安全方向）,云安全,failed,,,0,无法检查,"模型输出JSON解析失败：Unterminated string starting at: line 37 column 7 (char 1541)；模型原始输出：{
+  ""skills"": [
+    {
+      ""name"": ""SDL（安全开发生命周期）落地"",
+      ""category"": ""安全标准与合规"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""负责 SDL（安全开发生命周期）落地，将安全卡点嵌入 CI/CD 流水线""
+    },
+    {
+      ""name"": ""SAST（静态代码分析）工具管理"",
+      ""category"": ""安全工具与平台"",
+      ""requirement: 1. 攻防基础：精通 OWASP Top 10 漏洞原理（SQL注入/XSS/RCE/SSRF），能手写 PoC 或利用脚本，不仅会用工具扫，更懂代码层面的修复方案。2. Linux 安全：精通 Linux 系统安全机制（SELinux、AppArmor、Iptables、Auditd），能通过 Shell/Python 编写自动化基线检查脚本。3. 容器安全：熟悉 K8s 安全架构（RBAC、Network Policy、Secret Management），熟悉容器逃逸原理及防御手段。4. 工具栈：熟练使用 Nessus、AWVS、Burp Suite、HIDS（如 OSSEC/Wazuh）、WAF 等安全产品。5. 关键经验：有在 Jenkins/GitLab CI 中集成安全扫描工具的 DevSecOps 落地经验；主导过等保三级或关基系统的测评整改，熟悉公安部及行业安全标准；持有 CISP/CISSP/CISAW 证书者优先，有 SRC 排名或 CVE 编号者优先。"":"""",
+      ""evidence"": ""管理 SAST（静态代码分析）、DAST（动态测试）及 SCA（开源组件分析）工具（如 SonarQube、Fortify、Trivy），确保上线代码无高危漏洞""
+    },
+    {
+      ""name"": ""DAST（动态测试）工具管理"",
+      ""category"": ""安全工具与平台"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""管理 SAST（静态代码分析）、DAST（动态测试）及 SCA（开源组件分析）工具（如 SonarQube、Fortify、Trivy），确保上线代码无高危漏洞""
+    },
+    {
+      ""name"": ""SCA（开源组件分析）工具管理"",
+      ""category"": ""安全工具与平台"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""管理 SAST（静态代码分析）、DAST（动态测试）及 SCA（开源组件分析）工具（如 SonarQube、Fortify、Trivy），确保上线代码无高危漏洞""
+    },
+    {
+      ""name"": ""Log4j2 漏洞处理"",
+      ""category"": ""漏洞与渗透测试"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""建立开源组件漏洞预警机制，针对 Log4j2、Fastjson 等突发高危漏洞，快速定位受影响版本并推动研发修复""
+    },
+    {
+      ""name"": ""Fastjson 漏洞处理"",
+      ""category"": ""漏洞与渗透测试"",
+",0,0
+CLD016,云安全研发工程师,云安全,success,第一次提取,prompt_v1,5,通过基础检查,,0,0
+CLD017,云安全工程师(J31206),云安全,failed,,,0,无法检查,"模型输出JSON解析失败：Expecting property name enclosed in double quotes: line 60 column 35 (char 1647)；模型原始输出：{
+  ""skills"": [
+    {
+      ""name"": ""云安全体系与防护能力建设"",
+      ""category"": ""云与容器安全"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""负责云安全体系与防护能力建设及落地，涵盖主机安全、容器安全、API 安全、R. ASP 等云原生安全能力。""
+    },
+    {
+      ""name"": ""公有云安全架构梳理"",
+      ""category"": ""云与容器安全"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""负责有合作的公有云安全架构梳理，搭建适配业务的公有云安全防护体系。""
+    },
+    {
+      ""name"": ""主机安全配置"",
+      ""category"": ""云与容器安全"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""熟练掌握 Windows、Linux 系统安全配置、基线加固与漏洞排查，具备扎实系统安全功底。""
+    },
+    {
+      ""name"": ""容器安全"",
+      ""category"": ""云与容器安全"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""负责云安全体系与防护能力建设及落地，涵盖主机安全、容器安全、API 安全、RASP 等云原生安全能力。""
+    },
+    {
+      ""name"": ""API 安全"",
+      ""category"": ""云与容器安全"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""负责云安全体系与防护能力建设及落地，涵盖主机安全、容器安全、API 安全、RASP 等云原生安全能力。""
+    },
+    {
+      ""name"": ""RASP"",
+      ""category"": ""云与容器安全"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""负责云安全体系与防护能力建设及落地，涵盖主机安全、容器安全、API 安全、RASP 等云原生安全能力。""
+    },
+    {
+      ""name"": ""邮件安全网关部署优化"",
+      ""category"": ""网络基础与协议"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""负责邮件安全网关、数据库安全等云上核心安全设备的规划、部署与优化，保障云上业务与数据安全。""
+    },
+    {
+      ""name"": ""数据库安全"",
+      ""category"": ""数据库与数据安全"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""负责邮件安全网关、数据库安全等云上核心安全设备的规划、部署与优化，保障云上业务与数据安全。""
+    },
+    {
+      ""name"": ""Windows 系统安全配置"",
+      ""category"": ""操作系统与脚本"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""熟练掌握 Win",0,0
+CLD018,云安全专家,云安全,success,第一次提取,prompt_v1,7,通过基础检查,,0,0
+CLD019,FDE架构师（云安全）,云安全,success,第一次提取,prompt_v1,0,需要人工复核,技能列表为空,0,0
+CLD020,云平台安全工程师,云安全,success,第一次提取,prompt_v1,6,通过基础检查,,0,0
+CLD021,信息安全工程师,云安全,failed,,,0,无法检查,"模型输出JSON解析失败：Expecting property name enclosed in double quotes: line 66 column 35 (char 1777)；模型原始输出：{
+  ""skills"": [
+    {
+      ""name"": ""云基础设施安全"",
+      ""category"": ""云与容器安全"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""负责云基础设施、云产品及业务上云等安全能力、产品建设及风险控制运营。""
+    },
+    {
+      ""name"": ""云配置/基线策略检测及管控（CSPM）"",
+      ""category"": ""云与容器安全"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""建设和运营云 CSPM（配置/基线策略检测及管控）能力，避免云上各类配置不当造成的入侵和数据泄露风险。""
+    },
+    {
+      ""name"": ""云账号及凭据安全防护"",
+      ""category"": ""云与容器安全"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""建设和运营云账号及凭据安全防护能力，如凭据安全管控、泄露检测、权限不当、账号行为安全检测等。""
+    },
+    {
+      ""name"": ""云上资产及攻击面风险管理"",
+      ""category"": ""云与容器安全"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""建设云上资产及攻击面/风险管理能力，基于云攻击矩阵协同建设和提升云上安全防御能力。""
+    },
+    {
+      ""name"": ""安全需求评审"",
+      ""category"": ""通用安全能力"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""负责公司 SDL 体系建设，以及相应的安全需求评审、代码审计、安全测试、安全解决方案组件等工作。""
+    },
+    {
+      ""name"": ""代码审计"",
+      ""category"": ""通用安全能力"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""负责公司 SDL 体系建设，以及相应的安全需求评审、代码审计、安全测试、安全解决方案组件等工作。""
+    },
+    {
+      ""name"": ""安全测试"",
+      ""category"": ""通用安全能力"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""负责公司 SDL 体系建设，以及相应的安全需求评审、代码审计、安全测试、安全解决方案组件等工作。""
+    },
+    {
+      ""name"": ""漏洞应急响应"",
+      ""category"": ""安全运营与防护"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""负责公司漏洞应急响应以及漏洞治理相关工作，推动系统安全问题的解决方案及落地。""
+    },
+    {
+      ""name"": ""漏洞治理"",
+      ""category"": ""安全运营与防护"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""负责公司漏洞应急响应以及漏洞治理相关工作，推动系统安全问题的",0,0
+CLD022,基础设施安全资深工程师,云安全,success,第二次重试,prompt_v2,2,需要人工复核,1项技能缺少原文证据；1项证据未能在原文中匹配,1,1
+CLD023,云安全架构师,云安全,success,第一次提取,prompt_v1,8,通过基础检查,,0,0
+CLD024,高级云安全运营工程师,云安全,failed,,,0,无法检查,"模型输出JSON解析失败：Unterminated string starting at: line 67 column 19 (char 1782)；模型原始输出：{
+  ""skills"": [
+    {
+      ""name"": ""AWS安全运营"",
+      ""category"": ""云与容器安全"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""深入掌握 AWS、GCP 和 Azure 云平台的安全运营与最佳实践。""
+    },
+    {
+      ""name"": ""GCP安全运营"",
+      ""category"": ""云与容器安全"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""深入掌握 AWS、GCP 和 Azure 云平台的安全运营与最佳实践。""
+    },
+    {
+      ""name"": ""Azure安全运营"",
+      ""category"": ""云与容器安全"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""深入掌握 AWS、GCP 和 Azure 云平台的安全运营与最佳实践。""
+    },
+    {
+      ""name"": ""Kubernetes安全最佳实践"",
+      ""category"": ""云与容器安全"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""熟悉 Kubernetes 安全最佳实践。""
+    },
+    {
+      ""name"": ""CIEM工具实施"",
+      ""category"": ""安全工具与平台"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""开发并集成 CIEM 云基础设施权限管理、CSPM 云安全态势管理和 CWPP 云工作负载保护平台工具。""
+    },
+    {
+      ""name"": ""CSPM工具实施"",
+      ""category"": ""安全工具与平台"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""开发并集成 CIEM 云基础设施权限管理、CSPM 云安全态势管理和 CWPP 云工作负载保护平台工具。""
+    },
+    {
+      ""name"": ""CWPP工具实施"",
+      ""category"": ""安全工具与平台"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""开发并集成 CIEM 云基础设施权限管理、CSPM 云安全态势管理和 CWPP 云工作负载保护平台工具。""
+    },
+    {
+      ""name"": ""Falco运行时监控"",
+      ""category"": ""安全工具与平台"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""集成运行时安全工具如 Falco，监控和检测异常行为。""
+    },
+    {
+      ""name"": ""MITRE ATT&CK框架应用"",
+      ""category"": ""安全运营与防护"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""应用 MITRE ATT&CK 框架识别潜在的云攻击路径并实施相应的防御策略，不断评估和提升针对云原生威胁的检",0,0
+CLD025,云安全防护工程师,云安全,success,第一次提取,prompt_v1,6,通过基础检查,,0,0
+CLD026,云安全工程师,云安全,success,第一次提取,prompt_v1,7,通过基础检查,,0,0
+CLD027,云安全工程师（远程办公）,云安全,failed,,,0,无法检查,"模型输出JSON解析失败：Expecting value: line 72 column 27 (char 1784)；模型原始输出：{
+  ""skills"": [
+    {
+      ""name"": ""WAF"",
+      ""category"": ""安全工具与平台"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""WAF、HIDS、SOC、SOAR 及云安全产品的建设和运营。""
+    },
+    {
+      ""name"": ""HIDS"",
+      ""category"": ""安全工具与平台"",
+      ""requirement_level"": ""硬性要求"",
+      ""e: evidence"": ""WAF、HIDS、SOC、SOAR 及云安全产品的建设和运营。""
+    },
+    {
+      ""name"": ""SOC"",
+      ""category"": ""安全工具与平台"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""WAF、HIDS、SOC、SOAR 及云安全产品的建设和运营。""
+    },
+    {
+      ""name"": ""SOAR"",
+      ""category"": ""安全工具与平台"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""WAF、HIDS、SOC、SOAR 及云安全产品的建设和运营。""
+    },
+    {
+      ""name"": ""K8S 安全加固"",
+      ""category"": ""云与容器安全"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""推进云原生安全建设，包括且不限于 K8S 安全加固、安全监控、容器安全准入等。""
+    },
+    {
+      ""name"": ""Kubernetes"",
+      ""category"": ""云与容器安全"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""推进云原生安全建设，包括且不限于 K8S 安全加固、安全监控、容器安全准入等。""
+    },
+    {
+      ""name"": ""容器安全准入"",
+      ""category"": ""云与容器安全"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""推进云原生安全建设，包括且不限于 K8S 安全加固、安全监控、容器安全准入等。""
+    },
+    {
+      ""name"": ""入侵者攻防对抗"",
+      ""category"": ""安全运营与防护"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""对于入侵者或模拟攻击进行攻防对抗，并对安全事件进行响应。""
+    },
+    {
+      ""name"": ""安全事件响应"",
+      ""category"": ""安全运营与防护"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""对于入侵者或模拟攻击进行攻防对抗，并对安全事件进行响应。""
+    },
+    {
+      ""name"": ""红蓝攻防演练"",
+      ""category"": ""安全运营与防护"",
+      ""requirement_level"": ""硬性要求""",0,0
+CLD028,SecOps安全运营专家（漏洞与补丁管理方向）,云安全,failed,,,0,无法检查,"模型输出JSON解析失败：Unterminated string starting at: line 61 column 19 (char 1734)；模型原始输出：{
+  ""skills"": [
+    {
+      ""name"": ""Windows服务器补丁管理"",
+      ""category"": ""云与容器安全"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""制定并落地 Windows/Linux 服务器、中间件、数据库、网络设备周期性补丁更新策略""
+    },
+    {
+      ""name"": ""Linux服务器补丁管理"",
+      ""category"": ""云与容器安全"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""制定并落地 Windows/Linux 服务器、中间件、数据库、网络设备周期性补丁更新策略""
+    },
+    {
+      ""name"": ""中间件漏洞处置"",
+      ""category"": ""漏洞与渗透测试"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""熟悉 Windows、Linux 服务器补丁运维，了解中间件、数据库、网络设备漏洞处置。""
+    },
+    {
+      ""name"": ""数据库漏洞处置"",
+      ""category"": ""漏洞与渗透测试"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""熟悉 Windows、Linux 服务器补丁运维，了解中间件、数据库、网络设备漏洞处置。""
+    },
+    {
+      ""name"": ""网络设备漏洞处置"",
+      ""category"": ""漏洞与渗透测试"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""熟悉 Windows、Linux 服务器补丁运维，了解中间件、数据库、网络设备漏洞处置。""
+    },
+    {
+      ""name"": ""AWS云环境安全风险"",
+      ""category"": ""云与容器安全"",
+      ""requirement_level"": ""优先要求"",
+      ""evidence"": ""熟悉至少 2 种公有云：AWS / Azure / 阿里云，了解 EC2、ECS、RDS、Serverless 等云组件安全风险。""
+    },
+    {
+      ""name"": ""Azure云环境安全风险"",
+      ""category"": ""云与容器安全"",
+      ""requirement_level"": ""优先要求"",
+      ""evidence"": ""熟悉至少 2 种公有云：AWS / Azure / 阿里云，了解 EC2、ECS、RDS、Serverless 等云组件安全风险。""
+    },
+    {
+      ""name"": ""阿里云环境安全风险"",
+      ""category"": ""云与容器安全"",
+      ""requirement_level"": ""优先要求"",
+      ""evidence"": ""熟悉至少 2 种公有云：AWS / Azure / 阿里云，了解 EC2、ECS、RDS、Serverless 等云组件安全风险。""
+    },
+    {
+      ""name"": ""EC2安全风险"",
+      ""category"": ""云与容器安全"",
+      ",0,0
+CLD029,云平台运维工程师（安全管理方向）,云安全,success,第一次提取,prompt_v1,11,通过基础检查,,0,0
+CLD030,云端安全工程师,云安全,failed,,,0,无法检查,"模型输出JSON解析失败：Unterminated string starting at: line 67 column 19 (char 1836)；模型原始输出：{
+  ""skills"": [
+    {
+      ""name"": ""车联网云平台安全架构设计"",
+      ""category"": ""云与容器安全"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""负责车联网云平台、数字化业务平台及云原生基础设施的安全架构设计与落地""
+    },
+    {
+      ""name"": ""端云一体化安全体系构建"",
+      ""category"": ""云与容器安全"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""建立端云一体化安全体系""
+    },
+    {
+      ""name"": ""身份认证系统建设"",
+      ""category"": ""安全运营与防护"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""负责云平台身份认证、访问控制、权限管理、密钥管理等安全能力建设""
+    },
+    {
+      ""name"": ""API安全体系规划与建设"",
+      ""category"": ""安全运营与防护"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""负责 API 安全体系规划与建设，包括接口鉴权、授权、流量防护、风险识别、防刷防攻击等能力设计""
+    },
+    {
+      ""name"": ""Kubernetes安全方案设计"",
+      ""category"": ""云与容器安全"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""负责云原生安全建设，包括 Kubernetes、容器、Service Mesh、微服务架构等领域的安全方案设计""
+    },
+    {
+      ""name"": ""容器安全方案设计"",
+      ""category"": ""云与容器安全"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""负责云原生安全建设，包括 Kubernetes、容器、Service Mesh、微服务架构等领域的安全方案设计""
+    },
+    {
+      ""name"": ""Service Mesh安全方案设计"",
+      ""category"": ""云与容器安全"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""负责云原生安全建设，包括 Kubernetes、容器、Service Mesh、微服务架构等领域的安全方案设计""
+    },
+    {
+      ""name"": ""微服务架构安全方案设计"",
+      ""category"": ""云与容器安全"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""负责云原生安全建设，包括 Kubernetes、容器、Service Mesh、微服务架构等领域的安全方案设计""
+    },
+    {
+      ""name"": ""数据分级分类体系构建"",
+      ""category"": ""数据库与数据安全"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""负责数据安",0,0
+CLD031,云安全工程师,云安全,success,第一次提取,prompt_v1,4,通过基础检查,,0,0
+CLD032,云安全专家,云安全,success,第一次提取,prompt_v1,11,通过基础检查,,0,0
+CLD033,混合云安全架构师（保密招聘）,云安全,success,第一次提取,prompt_v1,6,通过基础检查,,0,0
+CLD034,云安全架构师-上海,云安全,failed,,,0,无法检查,"模型输出JSON解析失败：Expecting property name enclosed in double quotes: line 69 column 35 (char 1671)；模型原始输出：{
+  ""skills"": [
+    {
+      ""name"": ""云原生安全架构设计"",
+      ""category"": ""云与容器安全"",
+      ""requirement_level"": ""硬性要求"",
+     "": "": 2.0,  
+
+
+
+
+
+
+
+
+""evidence"": ""精通云原生安全架构阿里云/腾讯云/AWS/Azure 至少一种，掌握零信任、微隔离、SASE 等企业级方案设计。""
+    },
+    {
+      ""name"": ""漏洞全生命周期管理"",
+      ""category"": ""安全运营与防护"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""建立漏洞全生命周期管理体系，设计漏洞预防、检测、响应的自动化闭环流程。""
+    },
+    {
+      ""name"": ""AI/ML驱动的日志关联分析平台设计"",
+      ""category"": ""安全工具与平台"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""构建基于 AI/ML 的多源日志关联分析平台，设计实时威胁狩猎模型""
+    },
+    {
+      ""name"": ""零信任架构设计"",
+      ""category"": ""云与容器安全"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""精通云原生安全架构阿里云/腾讯云/AWS/Azure 至少一种，掌握零信任、微隔离、SASE 等企业级方案设计。""
+    },
+    {
+      ""name"": ""微隔离架构设计"",
+      ""category"": ""云与容器安全"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""精通云原生安全架构阿里云/腾讯云/AWS/Azure 至少一种，掌握零信任、微隔离、SASE 等企业级方案设计。""
+    },
+    {
+      ""name"": ""SASE架构设计"",
+      ""category"": ""云与容器安全"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""精通云原生安全架构阿里云/腾讯云/AWS/Azure 至少一种，掌握零信任、微隔离、SASE 等企业级方案设计。""
+    },
+    {
+      ""name"": ""ATT&CK框架应用"",
+      ""category"": ""安全运营与防护"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""深入理解 ATT&CK 框架、攻防对抗技术链，具备复杂漏洞的根因分析及防护体系优化能力。""
+    },
+    {
+      ""name"": ""威胁狩猎模型设计"",
+      ""category"": ""安全运营与防护"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""构建基于 AI/ML 的多源日志关联分析平台，设计实时威胁狩猎模型""
+    },
+    {
+      ""name"": ""SIEM+SOAR平台设计"",
+      ""category"": ""安全工具与平台"",
+      ""requirement_level"": ""硬",0,0
+CLD035,云安全运营工程师,云安全,success,第一次提取,prompt_v1,4,需要人工复核,1项证据未能在原文中匹配,0,1
+CLD036,高级云安全运营工程师,云安全,failed,,,0,无法检查,"模型输出JSON解析失败：Expecting value: line 72 column 27 (char 1752)；模型原始输出：{
+  ""skills"": [
+    {
+      ""name"": ""云安全资源池运营"",
+      ""category"": ""云与容器安全"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""5-10年以上云安全资源池运营经验""
+    },
+    {
+      ""name"": ""电力行业等保要求熟悉"",
+      ""category"": ""安全标准与合规"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""熟悉电力行业等保要求或关键信息基础设施安全标准""
+    },
+    {
+      ""name"": ""云防火墙配置"",
+      ""category"": ""安全工具与平台"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""精通云防火墙、漏扫、日志审计、WAF、IPS 等网络策略打通""
+    },
+    {
+      ""name"": ""漏洞扫描"",
+      ""category"": ""安全工具与平台"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""精通云防火墙、漏扫、日志审计、WAF、IPS 等网络策略打通""
+    },
+    {
+      ""name"": ""日志审计"",
+      ""category"": ""安全工具与平台"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""精通云防火墙、漏扫、日志审计、WAF、IPS 等网络策略打通""
+    },
+    {
+      ""name"": ""Web应用防火墙配置"",
+      ""category"": ""安全工具与平台"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""精通云防火墙、漏扫、日志审计、WAF、IPS 等网络策略打通""
+    },
+    {
+      ""name"": ""入侵防御系统配置"",
+      ""category"": ""安全工具与平台"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""精通云防火墙、漏扫、日志审计、WAF、IPS 等网络策略打通""
+    },
+    {
+      ""name"": ""VPC流量引流至安全资源池"",
+      ""category"": ""云与容器安全"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""如 VPC 流量引流至安全资源池""
+    },
+    {
+      ""name"": ""云安全策略配置"",
+      ""category"": ""安全运营与防护"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""精通云安全资源池安全组件使用如策略配置、日志查询、攻击研判等""
+    },
+    {
+      ""name"": ""日志查询"",
+      ""category"": ""安全运营与防护"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""精通云安全资源池安全组件使用如策略配置、日志查询、",0,0
+CLD037,网络安全工程师（南京）,云安全,failed,,,0,无法检查,"模型输出JSON解析失败：Unterminated string starting at: line 67 column 19 (char 1726)；模型原始输出：{
+  ""skills"": [
+    {
+      ""name"": ""网络架构安全评估"",
+      ""category"": ""安全运营与防护"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""定期对公司网络架构、云服务及业务系统开展安全风险评估和渗透测试""
+    },
+    {
+      ""name"": ""云平台安全配置管理"",
+      ""category"": ""云与容器安全"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""负责云服务环境如阿里云、腾讯云、AWS等的安全架构设计、基线配置与合规检查""
+    },
+    {
+      ""name"": ""渗透测试实施"",
+      ""category"": ""漏洞与渗透测试"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""定期对公司网络架构、云服务及业务系统开展安全风险评估和渗透测试，识别内外部安全风险""
+    },
+    {
+      ""name"": ""防火墙配置管理"",
+      ""category"": ""安全运营与防护"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""熟悉防火墙、WAF、IDS/IPS等主流安全设备的配置与管理""
+    },
+    {
+      ""name"": ""WAF配置管理"",
+      ""category"": ""安全运营与防护"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""熟悉防火墙、WAF、IDS/IPS等主流安全设备的配置与管理""
+    },
+    {
+      ""name"": ""IDS/IPS配置管理"",
+      ""category"": ""安全运营与防护"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""熟悉防火墙、WAF、IDS/IPS等主流安全设备的配置与管理""
+    },
+    {
+      ""name"": ""云安全组配置"",
+      ""category"": ""云与容器安全"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""熟悉至少一种主流云平台如阿里云、腾讯云、AWS等的安全产品与服务如安全组、云防火墙、KMS等""
+    },
+    {
+      ""name"": ""云防火墙配置管理"",
+      ""category"": ""云与容器安全"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""熟悉至少一种主流云平台如阿里云、腾讯云、AWS等的安全产品与服务如安全组、云防火墙、KMS等""
+    },
+    {
+      ""name"": ""KMS配置管理"",
+      ""category"": ""云与容器安全"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""熟悉至少一种主流云平台如阿里云、腾讯云、AWS等的安全产品与服务如安全组、云防火墙、KMS等""
+    },
+    {
+      ""name"": ""代码审计实施"",
+      ""c",0,0
+CLD038,云原生研发工程师（成都）,云安全,failed,,,0,无法检查,"模型输出JSON解析失败：Unterminated string starting at: line 73 column 19 (char 1882)；模型原始输出：{
+  ""skills"": [
+    {
+      ""name"": ""Kubernetes架构"",
+      ""category"": ""云与容器安全"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""深入理解Kubernetes架构和生态，具备Operator开发或CRD定制等扩展经验。""
+    },
+    {
+      ""name"": ""Operator开发"",
+      ""category"": ""云与容器安全"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""深入理解Kubernetes架构和生态，具备Operator开发或CRD定制等扩展经验。""
+    },
+    {
+      ""name"": ""CRD定制"",
+      ""category"": ""云与容器安全"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""深入理解Kubernetes架构和生态，具备Operator开发或CRD定制等扩展经验。""
+    },
+    {
+      ""name"": ""Golang/Python编程语言"",
+      ""category"": ""编程与开发"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""熟练掌握Golang/Python中的至少一门语言，具备扎实的编程能力。""
+    },
+    {
+      ""name"": ""Linux操作系统"",
+      ""category"": ""操作系统与脚本"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""熟悉Linux操作系统、计算机网络、常见数据结构和算法。""
+    },
+    {
+      ""name"": ""计算机网络"",
+      ""category"": ""网络基础与协议"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""熟悉Linux操作系统、计算机网络、常见数据结构和算法。""
+    },
+    {
+      ""name"": ""数据结构和算法"",
+      ""category"": ""网络基础与协议"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""熟悉Linux操作系统、计算机网络、常见数据结构和算法。""
+    },
+    {
+      ""name"": ""机器学习/大模型部署"",
+      ""category"": ""通用安全能力"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""具备机器学习/大模型部署和优化经验，熟悉常见推理框架和微调流程。""
+    },
+    {
+      ""name"": ""大模型微调"",
+      ""category"": ""通用安全能力"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""具备机器学习/大模型部署和优化经验，熟悉常见推理框架和微调流程。""
+    },
+    {
+      ""name"": ""推理框架"",
+      ""category"": ""通用安全",0,0
+CLD039,安全研究员（云原生）,云安全,failed,,,0,无法检查,"模型输出JSON解析失败：Unterminated string starting at: line 79 column 19 (char 1848)；模型原始输出：{
+  ""skills"": [
+    {
+      ""name"": ""Linux操作系统安全"",
+      ""category"": ""操作系统与脚本"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""熟悉linux操作系统安全""
+    },
+    {
+      ""name"": ""X86/X64/ARM/MIPS架构"",
+      ""category"": ""操作系统与脚本"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""熟悉X86/X64/ARM/MIPS等架构""
+    },
+    {
+      ""name"": ""汇编语言基础知识"",
+      ""category"": ""操作系统与脚本"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""熟悉汇编语言基础知识和操作系统原理""
+    },
+    {
+      ""name"": ""操作系统原理"",
+      ""category"": ""操作系统与脚本"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""熟悉汇编语言基础知识和操作系统原理""
+    },
+    {
+      ""name"": ""容器技术"",
+      ""category"": ""云与容器安全"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""熟悉容器、容器编排相关技术""
+    },
+    {
+      ""name"": ""容器编排技术"",
+      ""category"": ""云与容器安全"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""熟悉容器、容器编排相关技术""
+    },
+    {
+      ""name"": ""云原生架构原理"",
+      ""category"": ""云与容器安全"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""熟悉云原生架构原理""
+    },
+    {
+      ""name"": ""容器安全防护方法"",
+      ""category"": ""云与容器安全"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""熟悉常见的容器安全防护方法""
+    },
+    {
+      ""name"": ""容器安全开发经验"",
+      ""category"": ""云与容器安全"",
+      ""requirement_level"": ""优先要求"",
+      ""evidence"": ""具备容器安全开发经验者优先""
+    },
+    {
+      ""name"": ""容器内信息收集"",
+      ""category"": ""云与容器安全"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""熟悉容器内信息收集、权限提升、容器逃逸，集群及宿主机持久化控制等相关研究内容""
+    },
+    {
+      ""name"": ""容器权限提升"",
+      ""category"": ""云与容器安全"",
+      ""requirement_lev",0,0
+CLD040,安全专家,云安全,failed,,,0,无法检查,"模型输出JSON解析失败：Unterminated string starting at: line 67 column 19 (char 1731)；模型原始输出：{
+  ""skills"": [
+    {
+      ""name"": ""应用安全架构设计"",
+      ""category"": ""云与容器安全"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""精通前后端应用安全漏洞原理与防护方案、数据库安全加固、网络安全隔离与管控、AWS云安全、K8s容器安全、批处理调度系统安全""
+    },
+    {
+      ""name"": ""漏洞治理体系建设"",
+      ""category"": ""漏洞与渗透测试"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""精通漏洞治理 Vulnerability 体系建设""
+    },
+    {
+      ""name"": ""合规检查机制搭建"",
+      ""category"": ""安全标准与合规"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""可独立搭建合规检查、隐私防护、审计追溯全流程机制""
+    },
+    {
+      ""name"": ""数据隐私防护体系构建"",
+      ""category"": ""数据库与数据安全"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""搭建全链路数据隐私防护体系，覆盖数据采集、传输、存储、使用、导出、销毁全生命周期""
+    },
+    {
+      ""name"": ""AWS云资源安全加固"",
+      ""category"": ""云与容器安全"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""负责AWS云资源安全加固""
+    },
+    {
+      ""name"": ""EKS K8s容器集群安全治理"",
+      ""category"": ""云与容器安全"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""负责AWS云资源安全加固、EKS K8s容器集群安全治理""
+    },
+    {
+      ""name"": ""调度平台安全管控"",
+      ""category"": ""云与容器安全"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""负责AWS云资源安全加固、EKS K8s容器集群安全治理、调度平台安全管控""
+    },
+    {
+      ""name"": ""网络安全隔离与管控"",
+      ""category"": ""网络基础与协议"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""精通前后端应用安全漏洞原理与防护方案、数据库安全加固、网络安全隔离与管控、AWS云安全、K8s容器安全""
+    },
+    {
+      ""name"": ""数据库高危SQL拦截"",
+      ""category"": ""数据库与数据安全"",
+      ""requirement_level"": ""硬性要求"",
+      ""evidence"": ""数据库落地高危SQL拦截、防拖库、操作审计、权限管控""
+    },
+    {
+      ""name"": ""容器镜像漏洞管理"",
+      ""category"": ""云",0,0
+CLD041,云原生安全技术经理,云安全,success,第一次提取,prompt_v1,0,需要人工复核,技能列表为空,0,0
+CLD042,云平台安全工程师,云安全,success,第一次提取,prompt_v1,11,需要人工复核,1项证据未能在原文中匹配,0,1
+CLD043,高级网络安全架构师（J10198）,云安全,success,第一次提取,prompt_v1,5,通过基础检查,,0,0
