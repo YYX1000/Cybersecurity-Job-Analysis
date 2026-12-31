@@ -36,6 +36,7 @@ MAPPING_FILE = RESULTS_DIR / "skill_normalization_map.csv"
 NORMALIZED_FILE = RESULTS_DIR / "skill_details_normalized.csv"
 
 REPORT_FILE = REPORT_DIR / "analysis_report.md"
+REPO_URL = "https://github.com/YYX1000/Cybersecurity-Job-Analysis"
 
 
 def md_table(df: pd.DataFrame, columns: list[str] | None = None, max_rows: int | None = None,
@@ -173,6 +174,10 @@ def main() -> None:
 - **数据用途**：本项目采集、清洗和分析的公开招聘 JD 仅用于课程研究、教学复盘与个人能力规划，不作商业用途，不对外发布原始招聘正文。
 - **模型使用边界**：本地部署的开源大模型仅用于字段抽取、技能归类与候选标签生成，不直接撰写报告；统计口径、误差判断、岗位画像与学习路径由人工结合标注集、规范资料及可复现结果确认。
 - **脱敏处理**：清洗后的数据集 `dataset/jd_clean.csv` 已将公司名称替换为 `COMPANY_xxx` 形式并对邮箱、电话号码脱敏；采集原始数据 `dataset/jd_raw.csv` 含真实公司名称与来源链接，仅用于本地复现，不得对外发布。
+
+### 1.4 开源地址
+
+本项目代码、数据集、统计结果与报告已整理为开源仓库，地址为：{REPO_URL}。仓库包含 `src/` 全部可复现代码、`dataset/` 数据集、`results/` 统计结果、`figures/` 可视化图表、`report/` 分析报告与 `references/` 参考文献；本地打包的 `submission/` 提交目录已加入 `.gitignore`，不在仓库中。
 
 ## 2 数据与方法
 
@@ -436,6 +441,8 @@ def main() -> None:
 后续工作可从三方面展开：扩充人工标注规模并引入多人标注一致性检验；改进提示词与分块抽取策略以降低失败率；持续扩充技能本体与别名表，降低“其他”类占比。
 
 ## 8 复现说明
+
+本项目开源仓库地址：{REPO_URL}。
 
 项目目录结构如下（提交包 `submission/` 内为同一结构的自包含副本）：
 

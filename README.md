@@ -2,6 +2,8 @@
 
 大模型时代网络工程 / 网络安全就业分析、岗位画像与学习路径设计课程作业。
 
+开源地址：https://github.com/YYX1000/Cybersecurity-Job-Analysis
+
 ## 1. 项目内容
 
 - `dataset/`：清洗脱敏后的招聘 JD 数据集与原始模板数据。
