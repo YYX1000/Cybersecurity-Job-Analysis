@@ -17,3 +17,6 @@ desktop.ini
 # 临时文件与日志
 *.log
 ~$*
+
+# 打包提交目录（本地生成，不入库）
+submission/

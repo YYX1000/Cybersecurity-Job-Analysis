@@ -9,6 +9,8 @@
 - `results/`：抽取结果、标注集、技能归一化映射、评估指标、误差明细、覆盖率统计和统计表格。
 - `figures/`：岗位分布、规范技能类别分布、高频规范技能、模型与正则效果对比等可视化图表。
 - `report/analysis_report.md`：分析报告，包含岗位画像、OWASP LLM Top 10 / NIST CSF 映射、学习路径、评估局限性和作品集规划。
+- `references/`：参考文献（GB/T 7714 格式说明与 BibTeX）。
+- `submission/`：自包含打包提交目录（数据集、代码、图表、报告、参考文献），由本地生成并已加入 `.gitignore`，不入库。
 
 ## 2. 合规与使用边界
 
@@ -73,8 +75,10 @@ python src/build_report_docx.py
 | `results/top_skills.csv` | 高频规范技能排行（按覆盖 JD 数，含合并的原始标签数） |
 | `results/target_job_profile.csv` | 目标岗位画像统计 |
 | `figures/` | 可视化图表 PNG（含 `eval_metrics_comparison.png`） |
-| `report/analysis_report.md` | 完整分析报告 |
+| `report/analysis_report.md` | 完整分析报告（正式版 Markdown） |
 | `report/网络工程网络安全就业分析实验报告.docx` | Word 版实验报告 |
+| `references/参考文献.md`、`references/references.bib` | 参考文献（GB/T 7714 格式与 BibTeX） |
+| `submission/` | 打包提交目录（本地生成，已 gitignore，不入库） |
 
 > 统计口径：模型输出的原始技能标签碎片化严重，技能统计先通过 `src/skill_taxonomy.py` 的 `canonical_skill()` 归一到规范技能节点，再按 `(JD, 规范技能)` 去重；表格与图表使用同一份规范数据，`count` 均表示覆盖 JD 数，无法映射的标签保留在“其他”类。
 >

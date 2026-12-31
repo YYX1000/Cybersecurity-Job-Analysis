@@ -36,7 +36,7 @@ FIGURE_MAP = {
     "top_skills.png": "图 3　高频规范技能 Top 15（覆盖 JD 数）",
     "target_category_skills.png": "图 4　渗透测试岗位技能类别构成",
     "jd_length_distribution.png": "图 5　JD 正文长度分布",
-    "eval_metrics_comparison.png": "图 6　模型与正则 baseline 抽取效果对比",
+    "eval_metrics_comparison.png": "图 4　本地大模型与正则基线抽取效果对比",
 }
 
 
@@ -79,8 +79,9 @@ def add_heading(doc: Document, text: str, level: int):
 def add_body(doc: Document, text: str):
     p = doc.add_paragraph()
     set_paragraph_format(p)
-    # 去掉 Markdown 加粗符号，保留文本
+    # 去掉 Markdown 加粗与行内代码标记，保留文本
     text = re.sub(r"\*\*(.*?)\*\*", r"\1", text)
+    text = re.sub(r"`([^`]+)`", r"\1", text)
     r = p.add_run(text)
     set_run_font(r, size=12)
     return p
@@ -90,6 +91,7 @@ def add_bullet(doc: Document, text: str):
     p = doc.add_paragraph(style="List Bullet")
     set_paragraph_format(p, first_line_indent=False, line_spacing=1.5)
     text = re.sub(r"\*\*(.*?)\*\*", r"\1", text)
+    text = re.sub(r"`([^`]+)`", r"\1", text)
     r = p.add_run(text)
     set_run_font(r, size=12)
     return p
@@ -110,7 +112,8 @@ def shade_cell(cell, fill="D9D9D9"):
     tc_pr.append(shd)
 
 
-def add_table_from_csv(doc: Document, csv_path: Path, max_rows: int | None = None, header_fill="D9D9D9"):
+def add_table_from_csv(doc: Document, csv_path: Path, max_rows: int | None = None,
+                       header_fill="D9D9D9", header_names: dict[str, str] | None = None):
     if not csv_path.exists():
         add_body(doc, f"缺失表格：{csv_path.name}")
         return
@@ -119,6 +122,8 @@ def add_table_from_csv(doc: Document, csv_path: Path, max_rows: int | None = Non
     if not reader:
         return
     header, rows = reader[0], reader[1:]
+    if header_names:
+        header = [header_names.get(h, h) for h in header]
     if max_rows:
         rows = rows[:max_rows]
     table = doc.add_table(rows=1 + len(rows), cols=len(header))
@@ -185,11 +190,18 @@ def add_reference_table(doc: Document):
 def parse_markdown(doc: Document, md_text: str):
     lines = md_text.splitlines()
     i = 0
+    last_was_image = False
     while i < len(lines):
         line = lines[i].rstrip()
         if not line:
             i += 1
             continue
+        if last_was_image and re.match(r"^图\s*\d+", line):
+            # 图片题注已由 add_figure 使用 FIGURE_MAP 输出，跳过 Markdown 中的重复题注行
+            last_was_image = False
+            i += 1
+            continue
+        last_was_image = False
         if line.startswith("# "):
             add_title(doc, line[2:].strip())
         elif line.startswith("## "):
@@ -203,7 +215,12 @@ def parse_markdown(doc: Document, md_text: str):
         elif line.startswith("> "):
             add_body(doc, line[2:].strip())
         elif re.match(r"^\d+\. ", line):
-            add_bullet(doc, re.sub(r"^\d+\. ", "", line))
+            p = doc.add_paragraph()
+            set_paragraph_format(p, first_line_indent=False, line_spacing=1.5)
+            number_text = re.sub(r"\*\*(.*?)\*\*", r"\1", line)
+            number_text = re.sub(r"`([^`]+)`", r"\1", number_text)
+            r = p.add_run(number_text)
+            set_run_font(r, size=12)
         elif line.startswith("```"):
             code_lines = []
             i += 1
@@ -243,6 +260,7 @@ def parse_markdown(doc: Document, md_text: str):
                 filename = Path(match.group(1)).name
                 if filename in FIGURE_MAP:
                     add_figure(doc, filename, FIGURE_MAP[filename])
+                    last_was_image = True
         else:
             add_body(doc, line)
         i += 1
@@ -279,13 +297,23 @@ def main():
     # 补充关键统计表格，便于直接复核
     add_heading(doc, "附录 A　关键评估与岗位统计表", 1)
     add_body(doc, "表 A.1　模型与正则 baseline 抽取效果对比")
-    add_table_from_csv(doc, RESULTS_DIR / "evaluation_metrics.csv")
+    add_table_from_csv(doc, RESULTS_DIR / "evaluation_metrics.csv", header_names={
+        "method": "方法", "mode": "口径", "tp": "TP", "fp": "FP", "fn": "FN",
+        "precision": "精确率", "recall": "召回率", "f1": "F1",
+        "truth_count": "标注节点数", "pred_count": "预测节点数",
+    })
     add_body(doc, "表 A.2　目标岗位画像统计（学历、经验、技能）")
-    add_table_from_csv(doc, RESULTS_DIR / "target_job_profile.csv", max_rows=30)
+    add_table_from_csv(doc, RESULTS_DIR / "target_job_profile.csv", max_rows=30, header_names={
+        "requirement": "要求", "count": "数量", "profile_dimension": "维度",
+        "skill_category": "技能大类", "skill_name": "规范技能",
+    })
     add_body(doc, "表 A.3　高频规范技能统计（count 为覆盖 JD 数，raw_variants 为合并的原始标签数）")
-    add_table_from_csv(doc, RESULTS_DIR / "top_skills.csv", max_rows=20)
+    add_table_from_csv(doc, RESULTS_DIR / "top_skills.csv", max_rows=20, header_names={
+        "skill_name": "规范技能", "skill_category": "技能大类",
+        "count": "覆盖 JD 数", "raw_variants": "合并原始标签数",
+    })
 
-    # 报告正文仅内嵌三张主图；补充附录中未在 Markdown 正文展开的两张统计图
+    # 报告正文仅内嵌部分主图；补充附录中未在 Markdown 正文展开的两张统计图
     appendix_figures = [
         ("target_category_skills.png", "图 A.1　渗透测试岗位技能类别构成"),
         ("jd_length_distribution.png", "图 A.2　JD 正文长度分布"),
@@ -293,7 +321,6 @@ def main():
     for filename, caption in appendix_figures:
         add_figure(doc, filename, caption)
 
-    add_reference_table(doc)
     doc.save(OUT_FILE)
     print(f"DOCX 已生成：{OUT_FILE}")
 
